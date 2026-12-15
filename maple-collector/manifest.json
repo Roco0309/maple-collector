@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "메이플 매물 수집기",
+  "version": "1.1.0",
+  "description": "메이플 옥션의 현재 매물과 판매 기록을 비교합니다. 에테르넬 메이지햇과 구매 구간을 지원하는 방어구 6종의 제작비와 구매 적합성도 평가합니다.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://auction.maplestory.nexon.com/*"
+  ],
+  "action": {
+    "default_title": "메이플 매물 수집기 열기"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://auction.maplestory.nexon.com/*"
+      ],
+      "js": [
+        "core.js",
+        "purchase-cost.js",
+        "details.js",
+        "potential-transfer.js",
+        "base-price.js",
+        "adapter.js",
+        "collection-screen.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "collector.html"
+      ],
+      "matches": [
+        "https://auction.maplestory.nexon.com/*"
+      ]
+    }
+  ]
+}

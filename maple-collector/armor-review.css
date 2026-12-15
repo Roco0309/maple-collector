@@ -1,0 +1,25 @@
+.ar-controls,.ar-nav,.ar-title,.ar-parts,.ar-gear{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ar-controls{margin:16px 0;align-items:end}
+.ar-controls label{font-size:13px;display:grid;gap:4px;flex:1 1 126px;color:#526660}
+.ar-controls select{background:white;color:#1f3932;font:inherit;min-height:40px;border:1px solid #cddad5;border-radius:8px;padding:6px;min-width:0;width:100%}
+.ar-nav{justify-content:space-between;padding:12px 0;border-top:1px solid #dae5df;border-bottom:1px solid #dae5df;font-variant-numeric:tabular-nums}
+.ar-review h3,.ar-review h4{margin:0;color:#153d32}.ar-review h4{margin-top:16px}
+.ar-title{margin:18px 0 10px}.ar-review small{font-size:13px;color:#536961}
+.ar-review{font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.ar-note{padding:12px 14px;background:#f2f7f5;border-left:3px solid #247956;border-radius:2px 10px 10px 2px;margin:12px 0;color:#174638}
+.ar-stats,.ar-refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:10px;margin:14px 0}
+.ar-box{padding:14px;display:grid;align-content:start;gap:5px;border:1px solid #dce6e0;border-radius:12px;background:#fff}
+.ar-box strong{font-size:17px;letter-spacing:-.3px;color:#152f29;font-variant-numeric:tabular-nums}
+.ar-stats .ar-box:first-child{background:#113d33;color:white;border-color:transparent}
+.ar-stats .ar-box:first-child strong{color:white}.ar-stats .ar-box:first-child small{color:#c2eeda}
+.ar-tag,.ar-world,.ar-local{display:inline-flex;font-size:13px;font-weight:700;line-height:1.6;border-radius:6px;padding:3px 8px;background:#edf2f0;color:#385048}
+.ar-world,.ar-legend{background:#eaf6c0;color:#395a00}.ar-unique,.ar-r2{background:#fff0c5;color:#765307}.ar-epic{background:#f1e7ff;color:#682c99}.ar-rare{background:#dbedff;color:#1d5193}.ar-r0,.ar-r1{background:#166346;color:white}.ar-r4{background:#fce6e4;color:#973b32}
+.ar-gear,.ar-parts{gap:8px 12px;margin:9px 0;padding:10px 0}.ar-parts{font-size:14px;background:#f7f9f8;padding:12px;border-radius:10px}
+.ar-line{width:100%}.ar-refs{grid-template-columns:repeat(auto-fit,minmax(min(304px,100%),1fr));align-items:start}
+.ar-refs details{margin:0;background:#fff;border:1px solid #dce6e0;border-radius:10px;padding:14px;min-width:0}
+.ar-refs summary{font-weight:700;color:#194b39;cursor:pointer}.ar-peer{margin-top:10px;padding-top:12px;border-top:1px solid #dce6e0}
+.ar-peer .ar-gear{font-size:14px;margin:0}.ar-review button:disabled{opacity:.4;cursor:default}
+#armor-valuation>small,#armor-valuation>.primary{display:block;margin:12px 0}
+#armor-valuation[hidden],#spec-tier-controls[hidden]{display:none!important}
+#spec-tier-controls{margin:10px 0;background:#f1f8f4;padding:12px;border-radius:10px}
+

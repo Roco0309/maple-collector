@@ -1,0 +1,32 @@
+.purchase-price{display:block;min-width:0;color:#334351;font-size:14px;font-weight:400;line-height:1.45;text-align:left;margin:12px 0}
+.purchase-price-status{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:9px}
+.purchase-price-badge{display:inline-flex;align-items:center;border:1px solid #b9c8d5;border-radius:6px;padding:4px 9px;background:#e5edf3;color:#345268;font-size:12px;font-weight:800;line-height:1.3;white-space:nowrap}
+.purchase-price[data-price-state=charged] .purchase-price-badge{background:#82e59d;color:#123923;border-color:#68c883}
+.purchase-price[data-price-state=unknown] .purchase-price-badge{background:#f2f3f4;color:#64707b;border:1px dashed #949da5}
+.purchase-price-meaning{font-size:12px;font-weight:400;color:#64717b}
+.purchase-price-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:8px;align-items:stretch}
+.purchase-price-excluded,.purchase-price-included{display:flex;min-width:0;flex-direction:column;justify-content:space-between;gap:7px;padding:10px 12px;border:1px solid #e2e7eb;border-radius:8px;background:#f1f4f6}
+.purchase-price-included{background:#eef8f1;border-color:#c5dfcf}
+.purchase-price-label{display:block;color:#65717a;font-size:12px;font-weight:600}
+.purchase-price-amount{display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 5px;min-width:0;font-variant-numeric:tabular-nums;line-height:1.25}
+.purchase-price-excluded .purchase-price-amount{color:#56626c;font-size:16px;font-weight:500}
+.purchase-price-included .purchase-price-amount{color:#1e573d;font-size:24px;font-weight:800}
+.purchase-price-number{display:inline-block;white-space:nowrap;max-width:100%}
+.purchase-price-unit{font-size:11px;font-weight:500;white-space:nowrap}
+.purchase-price[data-price-state=unknown] .purchase-price-included{background:#f4f5f6;border:1px dashed #b5bcc3}
+.purchase-price[data-price-state=unknown] .purchase-price-included .purchase-price-amount{color:#727c84;font-size:20px}
+.purchase-price-surcharge{display:block;margin-top:8px;color:#596970;font-size:12px;font-weight:500;overflow-wrap:anywhere}
+.purchase-price[data-price-state=charged] .purchase-price-surcharge{color:#286345}
+.purchase-price-footnote{display:block;color:#78828a;font-size:11px;font-weight:400;line-height:1.5;margin-top:8px;overflow-wrap:anywhere}
+.purchase-price-compact{margin:12px 0 4px}
+.purchase-price-compact .purchase-price-status{gap:5px 8px;margin-bottom:7px}
+.purchase-price-compact .purchase-price-excluded,.purchase-price-compact .purchase-price-included{padding:8px;gap:5px}
+.purchase-price-compact .purchase-price-excluded .purchase-price-amount{font-size:14px}
+.purchase-price-compact .purchase-price-included .purchase-price-amount{font-size:18px}
+.purchase-price-compact .purchase-price-label,.purchase-price-compact .purchase-price-meaning{font-size:11px}
+.purchase-price-compact .purchase-price-surcharge{font-size:11px;margin-top:6px}
+.purchase-price-reference{margin:14px 0;padding-top:10px;border-top:1px solid #e3e8eb}
+.purchase-price-fixtures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.purchase-price-fixtures>article{min-width:0;padding:14px;border:1px solid #dce3e8;border-radius:10px;background:#fff}
+.purchase-price-fixtures h2{font-size:15px;margin:0 0 10px}
+@media(max-width:900px){.purchase-price-fixtures{grid-template-columns:1fr}}

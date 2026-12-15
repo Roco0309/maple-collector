@@ -1,0 +1,1002 @@
+{
+  "checkedAt": "2026-10-01",
+  "formulaSource": "https://github.com/mindongdong/maple-mate/blob/main/docs/starforce-expected-value-data.md",
+  "observationSource": "https://maplescouter.com/ko/simulator/starforce",
+  "verification": "250레벨 0~21성 전체 시도 비용과 200레벨 0→1성 223,200메소는 스카우터 실측과 일치. 나머지 값은 공개 계산식으로 산출하며 직접 실측과 구분합니다.",
+  "levels": {
+    "120": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 120,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 49000,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 97000,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 145000,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 193000,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 241000,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 289000,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 337000,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 385000,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 433000,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 481000,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 1962900,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 4513400,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 8219200,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 13684300,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 24189400,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        }
+      },
+      "maxStarforce": 15,
+      "costMethod": "published-formula"
+    },
+    "130": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 130,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 62000,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 123100,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 184100,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 245100,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 306100,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 367200,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 428200,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 489200,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 550300,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 611300,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 2495300,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 5738100,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 10449700,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 17398100,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 30754400,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 19586000,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 23069100,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 35891100,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 88996200,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 159001500,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        }
+      },
+      "maxStarforce": 20,
+      "costMethod": "published-formula"
+    },
+    "140": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 140,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 77200,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 153400,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 229700,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 305900,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 382100,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 458300,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 534600,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 610800,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 687000,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 763200,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 3116400,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 7166500,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 13051200,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 21729500,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 38411200,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 24462200,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 28812500,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 44826900,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 111153900,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 198588800,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        },
+        "20": {
+          "cost": 50974700,
+          "successPercent": 31.5,
+          "failurePercent": 58.23,
+          "destroyPercent": 10.27
+        },
+        "21": {
+          "cost": 92474100,
+          "successPercent": 15.75,
+          "failurePercent": 71.61,
+          "destroyPercent": 12.64
+        }
+      },
+      "maxStarforce": 30,
+      "costMethod": "published-formula"
+    },
+    "150": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 150,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 94800,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 188500,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 282300,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 376000,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 469800,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 563500,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 657300,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 751000,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 844800,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 938500,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 3832800,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 8814200,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 16052200,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 26726100,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 47243900,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 30087200,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 35437900,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 55134800,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 136714200,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 244255300,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        },
+        "20": {
+          "cost": 62696400,
+          "successPercent": 31.5,
+          "failurePercent": 58.23,
+          "destroyPercent": 10.27
+        },
+        "21": {
+          "cost": 113738800,
+          "successPercent": 15.75,
+          "failurePercent": 71.61,
+          "destroyPercent": 12.64
+        }
+      },
+      "maxStarforce": 30,
+      "costMethod": "published-formula"
+    },
+    "160": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 160,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 114800,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 228600,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 342300,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 456100,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 569900,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 683700,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 797400,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 911200,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 1025000,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 1138800,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 4651300,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 10697000,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 19481200,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 32435400,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 57336400,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 36514500,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 43008300,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 66913100,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 165920200,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 296435300,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        },
+        "20": {
+          "cost": 76090000,
+          "successPercent": 31.5,
+          "failurePercent": 58.23,
+          "destroyPercent": 10.27
+        },
+        "21": {
+          "cost": 138036600,
+          "successPercent": 15.75,
+          "failurePercent": 71.61,
+          "destroyPercent": 12.64
+        }
+      },
+      "maxStarforce": 30,
+      "costMethod": "published-formula"
+    },
+    "200": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": null,
+      "level": 200,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 223200,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 445400,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 667700,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 889900,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 1112100,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 1334300,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 1556600,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 1778800,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 2001000,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 2223200,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 9083700,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 20891500,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 38048200,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 63349500,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 111984100,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 71316500,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 83999600,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 130688600,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 324061900,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 578974200,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        },
+        "20": {
+          "cost": 148612400,
+          "successPercent": 31.5,
+          "failurePercent": 58.23,
+          "destroyPercent": 10.27
+        },
+        "21": {
+          "cost": 269601800,
+          "successPercent": 15.75,
+          "failurePercent": 71.61,
+          "destroyPercent": 12.64
+        }
+      },
+      "maxStarforce": 30,
+      "costMethod": "published-formula"
+    },
+    "250": {
+      "checkedAt": "2026-10-01",
+      "source": "https://maplescouter.com/ko/simulator/starforce",
+      "itemName": "에테르넬 메이지햇",
+      "level": 250,
+      "event": "없음",
+      "mvp": "브론즈",
+      "pcRoom": false,
+      "safeguard": false,
+      "recovery": "12성 복구 / 노작 1개. 원래 단계 복구 비용은 미수집.",
+      "precision": "화면 표시 확률(0.01% 단위). 실패 유지 확률은 100 - 성공 - 파괴로 계산.",
+      "steps": {
+        "0": {
+          "cost": 435000,
+          "successPercent": 99.75,
+          "failurePercent": 0.25,
+          "destroyPercent": 0
+        },
+        "1": {
+          "cost": 869100,
+          "successPercent": 94.5,
+          "failurePercent": 5.5,
+          "destroyPercent": 0
+        },
+        "2": {
+          "cost": 1303100,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "3": {
+          "cost": 1737100,
+          "successPercent": 89.25,
+          "failurePercent": 10.75,
+          "destroyPercent": 0
+        },
+        "4": {
+          "cost": 2171100,
+          "successPercent": 84,
+          "failurePercent": 16,
+          "destroyPercent": 0
+        },
+        "5": {
+          "cost": 2605200,
+          "successPercent": 78.75,
+          "failurePercent": 21.25,
+          "destroyPercent": 0
+        },
+        "6": {
+          "cost": 3039200,
+          "successPercent": 73.5,
+          "failurePercent": 26.5,
+          "destroyPercent": 0
+        },
+        "7": {
+          "cost": 3473200,
+          "successPercent": 68.25,
+          "failurePercent": 31.75,
+          "destroyPercent": 0
+        },
+        "8": {
+          "cost": 3907300,
+          "successPercent": 63,
+          "failurePercent": 37,
+          "destroyPercent": 0
+        },
+        "9": {
+          "cost": 4341300,
+          "successPercent": 57.75,
+          "failurePercent": 42.25,
+          "destroyPercent": 0
+        },
+        "10": {
+          "cost": 17740600,
+          "successPercent": 52.5,
+          "failurePercent": 47.5,
+          "destroyPercent": 0
+        },
+        "11": {
+          "cost": 40802800,
+          "successPercent": 47.25,
+          "failurePercent": 52.75,
+          "destroyPercent": 0
+        },
+        "12": {
+          "cost": 74312000,
+          "successPercent": 42,
+          "failurePercent": 58,
+          "destroyPercent": 0
+        },
+        "13": {
+          "cost": 123728500,
+          "successPercent": 36.75,
+          "failurePercent": 63.25,
+          "destroyPercent": 0
+        },
+        "14": {
+          "cost": 218718100,
+          "successPercent": 31.5,
+          "failurePercent": 68.5,
+          "destroyPercent": 0
+        },
+        "15": {
+          "cost": 139289100,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "16": {
+          "cost": 164060800,
+          "successPercent": 31.5,
+          "failurePercent": 66.44,
+          "destroyPercent": 2.05
+        },
+        "17": {
+          "cost": 255250300,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "18": {
+          "cost": 632932500,
+          "successPercent": 15.75,
+          "failurePercent": 77.51,
+          "destroyPercent": 6.74
+        },
+        "19": {
+          "cost": 1130808000,
+          "successPercent": 15.75,
+          "failurePercent": 75.83,
+          "destroyPercent": 8.43
+        },
+        "20": {
+          "cost": 290257600,
+          "successPercent": 31.5,
+          "failurePercent": 58.23,
+          "destroyPercent": 10.27
+        },
+        "21": {
+          "cost": 526565100,
+          "successPercent": 15.75,
+          "failurePercent": 71.61,
+          "destroyPercent": 12.64
+        },
+        "22": {
+          "cost": 371070400,
+          "successPercent": 15.75,
+          "failurePercent": 67.4,
+          "destroyPercent": 16.85
+        }
+      },
+      "maxStarforce": 30,
+      "costMethod": "scouter-observed",
+      "step22Sources": {
+        "cost": "https://maplestorywiki.net/w/Starforcing",
+        "chance": "https://cheonjang.com/starforce/22-25",
+        "event": "https://maple.dwjeong.com/encyclopedia/equipment-starforce-and-scroll-enhancement",
+        "costMethod": "published-formula"
+      }
+    }
+  }
+}
