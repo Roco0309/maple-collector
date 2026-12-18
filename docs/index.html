@@ -1,0 +1,1420 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-CsIUi3DPHDk/e6pZF0gXSpNlaNtTrDrEZ65VZBzdIyE=' 'sha256-n7pXzoAZj7eb++rIc34mP1Lhuzx+NDuJmotCZm17dsc=' 'sha256-huPX4w1lEK3bRkEF4mP50JSOHkx0vH4lP1U6RylvhD4=' 'sha256-UqO3kuJMyxVl0eIyjCDCMAEFS9YsqgUgPZlTbmADMII=' 'sha256-atXIdrupmaBnTbTavZxCMWdzuRCnB15hdJmKmn9KWTo=' 'sha256-XvXnXwyFzh+Xzp2A+YqP9Sy8wxnq7VtDPDgc36vFwY8=' 'sha256-gdy780omoe1txRi29XjPKieweUk8Wu57DdLRZ6JFCj8=' 'sha256-dyuP3xWFn3qUbiT8Ky5O5mQgUBdD0IfNWSAPEd1SDxc=' 'sha256-bWr/LQGYmQ3rgTq89NlxfzAFU7SIXSr47L17CCwumzw=' 'sha256-7wbKYKDATH7rh48z4NziHCUB8j+IId6F7FGxdtyqg40=' 'sha256-xLKRLHCMjnKDhIC+EHYP0bPH6Bv8hiUkgHdatySXusY=' 'sha256-VKr/27aRb2NS+2Bs6dsITKmVD00SglrCfVzzfegvWC4=' 'sha256-24lD/X9qTepEp4MQUlpelt+BMnYBKn+qyEvm0NS5INw='; connect-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>메이플 매물 분석실</title>
+<style>:root{font-family:"Segoe UI","Malgun Gothic",sans-serif;color:#202d29;background:#f4f6f2;font-size:14px;--green:#245b44;--line:#dce3dc}*{box-sizing:border-box}body{margin:0}header{height:88px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(28px,calc((100vw - 1180px)/2));background:#fff}.brand{display:flex;align-items:center;gap:12px}.brand strong{font-size:18px}.brand small{display:block;font-size:10px;letter-spacing:1.5px;margin-top:5px;color:#75827b}.mark{display:grid;place-items:center;background:var(--green);color:#fff;border-radius:12px;width:42px;height:42px;font-size:23px;font-weight:700}.badge{font-size:12px;border:1px solid var(--line);border-radius:30px;padding:7px 13px;color:#607269}.layout{max-width:1180px;margin:40px auto;display:grid;grid-template-columns:440px minmax(0,1fr);gap:24px}.intro,.connection{grid-column:1/-1}.intro h1{font-size:38px;line-height:1.35;letter-spacing:-1.5px;margin:10px 0 16px}.intro>p:last-child{color:#65746c;font-size:15px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1px;color:var(--green)}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 3px 10px #14321c03}.connection{display:flex;align-items:center;justify-content:space-between;gap:20px}.connection h2{margin:0 0 8px}.connection p{margin:0;color:#607269}.connection-controls{display:flex;gap:8px;align-items:center}.connection select{max-width:200px}.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.section-title h2,h2{font-size:16px;margin:0}.section-title>span{color:#75827b;font-size:12px}fieldset{border:0;padding:0;margin:0;min-width:0}.grid{display:grid;gap:14px;margin-bottom:16px}.two{grid-template-columns:1fr 1fr}label{display:block;font-size:12px;color:#53635a;font-weight:600}input,select{display:block;width:100%;padding:10px 11px;background:#fff;border:1px solid #d4ddd5;border-radius:7px;font:inherit;color:#25352c;min-width:0;margin-top:7px;height:40px}input:focus,select:focus{outline:2px solid #76a58b;outline-offset:1px}button{background:#fff;border:1px solid #cdd8cf;border-radius:8px;font:inherit;color:#365b45;padding:10px 12px;cursor:pointer;white-space:nowrap;font-size:12px}button:hover{background:#f0f5f0}button:disabled{opacity:.45;cursor:default}.primary{background:var(--green);border-color:var(--green);color:white;padding:13px 15px;font-weight:600}.primary:hover{background:#1a4734}.hint{font-size:12px;line-height:1.7;color:#7b887f;margin:10px 0 20px}.range{display:flex;align-items:center;gap:7px}.range span{margin-top:7px;color:#a0aca3}.range input{width:50%}details{border-top:1px solid var(--line);padding-top:18px}summary{font-weight:600;cursor:pointer}.option-group{border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0}.option-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px;font-size:12px}.option-heading label{display:flex;align-items:center;gap:5px;font-weight:400}.option-heading input{width:14px;height:14px;margin:0}.option-row{display:grid;grid-template-columns:minmax(0,1fr) 64px 26px;gap:6px;align-items:center}.option-row input,.option-row select{font-size:12px;padding:8px 6px}.option-row button{margin-top:7px;padding:8px 0;border:0;color:#8c5555}.add{padding:6px 9px;margin-top:10px;border-style:dashed}.submit-row{margin-top:25px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;justify-content:space-between}.submit-row p{color:#7b887f;font-size:11px;line-height:1.7}.results{align-self:start;position:static}#message{background:#f0f5ef;color:#355f43;padding:14px;border-radius:9px;line-height:1.65;font-size:13px}#message.error{background:#fff0ed;color:#9c3528}.summary{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.summary strong{font-size:20px}.summary span{font-size:12px;color:#687a6d}.result-tools{display:flex;gap:8px;justify-content:flex-end;margin:16px 0}.empty{text-align:center;padding:65px 10px;color:#86948a}.empty span{font-size:52px}.empty h3{font-size:16px;font-weight:500;color:#53685b}.empty p{font-size:12px}.table-wrap{overflow:auto;max-height:650px}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;background:#f4f7f2;color:#718073;font-weight:500;position:sticky;top:0}td,th{padding:12px 8px;border-bottom:1px solid #edf1eb}td.price{font-weight:700;white-space:nowrap;color:var(--green)}td small{display:block;color:#8a958d;margin-top:4px}footer{text-align:center;font-size:11px;color:#8a958c;padding:0 20px 30px}#summary[hidden]{display:none}@media(max-width:1000px){.layout{margin:24px;grid-template-columns:1fr}.connection{align-items:flex-start;flex-direction:column}.results{position:static}.intro h1{font-size:30px}.connection-controls{flex-wrap:wrap}}@media(max-width:480px){.layout{margin:14px}.panel{padding:16px}.two{grid-template-columns:1fr}.submit-row{align-items:stretch;flex-direction:column}.badge{display:none}}
+
+#ranges>label:first-child{grid-column:1/-1}
+.connection{display:block}.connection-top{display:flex;align-items:center;justify-content:space-between;gap:20px}.quota-card{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:24px;padding:24px 28px;border:1px solid #c8ddcb;border-radius:12px;background:#f0f6ed}.connection .quota-label{font-size:14px;font-weight:700;color:#365b45}.quota-number{display:flex;align-items:baseline;gap:10px;margin-top:4px;color:#245b44}.quota-number strong{font-size:64px;line-height:1.1;letter-spacing:-2px;font-variant-numeric:tabular-nums}.quota-number span{font-size:22px;font-weight:600}.quota-details{width:min(420px,50%)}.connection .quota-details p{font-size:16px;font-weight:600;color:#365b45}.quota-details small{display:block;margin-top:10px;color:#778775;font-size:12px}.quota-details progress{display:block;width:100%;height:9px;margin-top:14px;border:0;border-radius:9px;overflow:hidden;accent-color:#397d52}.quota-details progress[hidden]{display:none}.quota-details progress::-webkit-progress-bar{background:#dce8d9;border-radius:9px}.quota-details progress::-webkit-progress-value{background:#397d52;border-radius:9px}.quota-low{background:#fff5e8;border-color:#ebcfaa}.quota-low .quota-number{color:#a35916}.quota-low progress::-webkit-progress-value{background:#bd792e}@media(max-width:760px){.connection-top{align-items:flex-start;flex-direction:column}.quota-card{padding:20px;gap:20px}.quota-number strong{font-size:52px}.connection .quota-details p{font-size:13px}}@media(max-width:420px){.quota-card{align-items:flex-start;flex-direction:column}.quota-details{width:100%}}
+
+.comparison-panel{grid-column:1/-1;min-width:0}#valuation form>details{margin:18px 0}#valuation .table-wrap input{min-width:90px}#valuation p{line-height:1.7}.submit-row{flex-wrap:wrap}
+
+.sales-search-box{border-top:1px solid #d3ddd5;margin-top:24px;padding-top:16px}
+
+.background-mode{display:flex;align-items:center;gap:8px;margin:16px 0}.background-mode input{width:18px;height:18px;margin:0}
+
+.screen-tests{padding:16px;border:1px solid #d4ddd5;border-radius:10px;margin:12px 0}.screen-tests button{margin-top:12px}.embedded .screen-tests,.embedded .background-mode,.embedded .background-mode+p,.embedded .connection-controls,.embedded header{display:none}.embedded .layout{margin-top:20px}
+
+.valuation-overview,.valuation-paths{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0}.valuation-overview>div,.valuation-paths>div{padding:16px;background:#f0f5ef;border:1px solid #dce3dc;border-radius:10px}.valuation-overview span,.valuation-paths span{display:block;font-size:12px;color:#53635a}.valuation-overview strong,.valuation-paths strong{display:block;margin-top:8px;font-size:20px}.valuation-toolbar{display:flex;gap:12px;margin:18px 0}.valuation-toolbar select{max-width:260px}.valuation-card{padding:20px;border:1px solid #dce3dc;border-radius:12px;margin:16px 0;background:#fff}
+[data-verdict="적극 추천"]{--tier:#146745}
+[data-verdict="구매 적합"]{--tier:#155f8c}
+[data-verdict="구매 고려"]{--tier:#825509}
+[data-verdict="비추천"]{--tier:#ac3542}
+[data-verdict="판단 보류"]{--tier:#55636a}
+.valuation-card[data-verdict],.valuation-overview [data-verdict]{border-top:3px solid var(--tier,#dae2da)}
+.valuation-card[data-verdict]>strong,.valuation-overview [data-verdict] strong{color:var(--tier)}
+.valuation-toolbar{flex-wrap:wrap}
+.valuation-paths{grid-template-columns:repeat(3,minmax(0,1fr))}.valuation-paths strong{font-size:16px}.valuation-settings{margin-top:18px}.valuation-settings form{padding-top:16px}@media(max-width:760px){.valuation-overview{grid-template-columns:1fr 1fr}.valuation-paths{grid-template-columns:1fr}}
+
+#valuation .auction-detail{min-width:0}#valuation .auction-detail .auction-browser{grid-template-columns:1fr}#valuation .valuation-paths{grid-template-columns:1fr}.valuation-toolbar{flex-wrap:wrap}#filters .background-mode{display:flex}
+#valuation .route-choice{margin:12px 0;padding:14px;border-radius:10px;background:#f1f6f0;border:1px solid var(--line)}
+#valuation .route-choice>strong{color:#245640}#valuation .route-choice p{margin:6px 0}
+#valuation .route-choice details{margin-top:10px;background:white;padding:10px;border-radius:6px}
+
+.market-research fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border:1px solid var(--line);border-radius:10px;padding:16px}.market-research fieldset label{display:flex;align-items:center;gap:10px;margin:0}.market-research input[type=checkbox]{width:auto;min-width:16px}.market-research .research-status{padding:14px;background:#f0f5ef;border-radius:8px}.market-research table{margin:16px 0}.market-research select{margin:10px 0}.market-research small{display:block}@media(max-width:760px){.market-research fieldset{grid-template-columns:1fr}}
+</style>
+<style>.item-details{padding:8px 0;border:0}.item-details>summary{font-size:12px;color:#245b44}.item-details h3{font-size:13px;margin:18px 0 8px}.item-details ul{padding-left:20px;line-height:1.9}.detail-heading{display:flex;justify-content:space-between;gap:12px;margin:18px 0 10px}.detail-heading span{font-weight:700;color:#a87219;white-space:nowrap}.detail-meta{font-size:12px;color:#65746c;line-height:1.7;margin:5px 0}.detail-legend{font-size:11px;color:#65746c;margin:18px 0 8px}.detail-table-wrap{overflow-x:auto}.detail-table-wrap th{position:static;white-space:nowrap}.detail-table-wrap td,.detail-table-wrap th{padding:8px 7px;font-size:11px}.detail-table-wrap td:nth-child(4){color:#946312}.detail-table-wrap td:nth-child(5){color:#5068b8}.detail-table-wrap td:nth-child(6){color:#168862}.detail-warning{background:#fff5e8;color:#92511c;padding:10px;border-radius:6px;font-size:12px;line-height:1.6}.detail-raw{margin-top:15px;padding-top:10px}.detail-raw summary{font-size:11px;color:#6c7a70}.detail-raw pre{white-space:pre-wrap;font:12px/1.65 monospace;background:#f5f7f4;padding:12px;max-height:350px;overflow:auto}#cancel{margin-top:12px;color:#945128}#cancel[hidden]{display:none}
+
+/* Auction-like result browser: stays in document flow. */
+#filters,.results{grid-column:1/-1}.result-tabs{display:flex;gap:6px;border-bottom:1px solid #dce3dc;margin:18px 0}.result-tabs button{border:0;border-radius:8px 8px 0 0;padding:14px 24px;font-size:15px;font-weight:700;color:#718078}.result-tabs button[aria-pressed=true]{color:#bd6100;background:#fff3e2;box-shadow:inset 0 -3px #eea034}.auction-browser{display:grid;grid-template-columns:minmax(0,1fr) minmax(350px,.85fr);gap:24px;align-items:start}.auction-list{display:grid;gap:10px}.auction-card{display:block;width:100%;text-align:left;padding:16px;white-space:normal;border:1px solid #dce1e6;border-radius:10px;background:#fafbfc;color:#29333e}.auction-card:hover{background:#f3f6f8}.auction-card[aria-pressed=true]{border-color:#eaa341;background:#fff9ef;box-shadow:inset 3px 0 #eaa341}.card-top{display:flex;justify-content:space-between;gap:8px;font-size:15px}.card-stars{color:#a76a00;white-space:nowrap;font-weight:700}.card-badges{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap}.card-badges span{font-size:11px;padding:3px 7px;background:#e9edf1;color:#596675;border-radius:4px}.card-badges [data-grade="레전드리"]{color:#4e7100;background:#edf4d5}.card-badges [data-grade="유니크"]{color:#906100;background:#fff0cd}.card-badges [data-grade="에픽"]{color:#7147a9;background:#eee5fa}.card-badges [data-grade="레어"]{color:#24679f;background:#e0effb}.card-options{display:block;color:#627080;font-size:12px;line-height:1.6}.card-price{display:block;font-size:18px;color:#223e50;margin-top:14px;font-variant-numeric:tabular-nums}.card-time{display:block;font-size:11px;color:#6e7984;margin-top:6px}.auction-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0;font-size:12px}.auction-detail{min-width:0;position:static}.selected-price{font-weight:700;font-size:15px;margin:0 0 12px;color:#334351}.auction-tooltip{background:linear-gradient(135deg,#30333e,#22252c);border:1px solid #484b57;border-radius:12px;color:#f5f5f7;padding:22px;font-size:14px;line-height:1.65;overflow-wrap:anywhere;box-shadow:0 8px 24px #20252f16}.tooltip-stars{display:grid;grid-template-columns:repeat(15,1fr);max-width:300px;margin:0 auto 12px;color:#5b5e66;font-size:17px;line-height:1.2;text-align:center}.tooltip-stars .lit{color:#ffc238}.auction-tooltip .tooltip-name{font-size:21px;text-align:center;line-height:1.45;margin:10px 0 12px;color:white}.tooltip-trade{color:#ffab40;text-align:center;margin:3px 0;font-size:13px}.tooltip-meta{border-top:1px solid #ffffff25;border-bottom:1px solid #ffffff25;padding:15px 0;margin:18px 0;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;color:#c4cbd6}.tooltip-set{color:#dce2ed}.tooltip-power{color:#bac4d3;font-size:12px}.tooltip-stats{padding:12px 0}.tooltip-stat{margin:3px 0;line-height:1.75}.stat-name{display:inline-block;min-width:72px;color:#bec7d4;margin-right:8px}.stat-parts{font-size:13px;color:#f5f5f7}.stat-base{color:#fff}.stat-starforce{color:#ffd749}.stat-scroll{color:#9cb9ff}.stat-additional{color:#36e6bb}.tooltip-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;margin:4px 0 16px}.tooltip-potential{border-top:1px solid #ffffff25;padding-top:12px;margin-top:16px}.tooltip-potential h4{color:#c7f347;font-size:16px;margin:0 0 9px}.tooltip-potential[data-grade="유니크"] h4{color:#ffd749}.tooltip-potential[data-grade="에픽"] h4{color:#caa4ff}.tooltip-potential[data-grade="레어"] h4{color:#9cb9ff}.tooltip-potential p{margin:5px 0;color:#f1f2f6}.auction-tooltip>.item-details{border-top:1px solid #ffffff25;margin-top:22px;padding-top:15px}.auction-tooltip>.item-details>summary{color:#bbc9db}.auction-tooltip .detail-meta,.auction-tooltip .detail-legend,.auction-tooltip .hint{color:#b8c3d3}.auction-tooltip .detail-table-wrap{background:#fff;color:#27323b;border-radius:5px}.auction-tooltip .detail-heading{flex-wrap:wrap}.auction-tooltip .detail-heading span{color:#ffd749}.auction-tooltip .detail-raw summary{color:#bdc8da}.auction-tooltip .detail-raw pre{color:#263641}.auction-card:focus-visible,.result-tabs button:focus-visible{outline:3px solid #3d819d;outline-offset:2px}
+@media(min-width:900px){#filters #option-groups{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}#filters #ranges{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:780px){.auction-browser{grid-template-columns:1fr}.auction-list{max-height:440px;overflow:auto}.auction-tooltip{padding:18px}.tooltip-name{font-size:19px}.result-tabs button{flex:1;padding:12px}.auction-detail{position:static}}
+
+.auction-list{max-height:680px;overflow:auto;padding:2px 4px 2px 2px}
+@media(max-width:780px){.auction-list{max-height:440px}}
+
+.tooltip-stars{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px;row-gap:5px;max-width:320px}.tooltip-stars .star-group{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px}
+
+.tooltip-scroll{border-top:1px solid #50535e;margin-top:14px;padding-top:12px}.tooltip-scroll h4{color:#c4aeff;margin:0 0 8px}.tooltip-scroll p{font-size:13px;line-height:1.65}.scroll-offer{padding:16px;margin:12px 0;border:1px solid #cbd7cb;border-radius:12px}.scroll-offer h4{margin:0 0 8px}.scroll-offer p{font-size:14px;line-height:1.6}.scroll-calculator button{margin-top:8px}
+</style>
+<style>.purchase-price{display:block;min-width:0;color:#334351;font-size:14px;font-weight:400;line-height:1.45;text-align:left;margin:12px 0}
+.purchase-price-status{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:9px}
+.purchase-price-badge{display:inline-flex;align-items:center;border:1px solid #b9c8d5;border-radius:6px;padding:4px 9px;background:#e5edf3;color:#345268;font-size:12px;font-weight:800;line-height:1.3;white-space:nowrap}
+.purchase-price[data-price-state=charged] .purchase-price-badge{background:#82e59d;color:#123923;border-color:#68c883}
+.purchase-price[data-price-state=unknown] .purchase-price-badge{background:#f2f3f4;color:#64707b;border:1px dashed #949da5}
+.purchase-price-meaning{font-size:12px;font-weight:400;color:#64717b}
+.purchase-price-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:8px;align-items:stretch}
+.purchase-price-excluded,.purchase-price-included{display:flex;min-width:0;flex-direction:column;justify-content:space-between;gap:7px;padding:10px 12px;border:1px solid #e2e7eb;border-radius:8px;background:#f1f4f6}
+.purchase-price-included{background:#eef8f1;border-color:#c5dfcf}
+.purchase-price-label{display:block;color:#65717a;font-size:12px;font-weight:600}
+.purchase-price-amount{display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 5px;min-width:0;font-variant-numeric:tabular-nums;line-height:1.25}
+.purchase-price-excluded .purchase-price-amount{color:#56626c;font-size:16px;font-weight:500}
+.purchase-price-included .purchase-price-amount{color:#1e573d;font-size:24px;font-weight:800}
+.purchase-price-number{display:inline-block;white-space:nowrap;max-width:100%}
+.purchase-price-unit{font-size:11px;font-weight:500;white-space:nowrap}
+.purchase-price[data-price-state=unknown] .purchase-price-included{background:#f4f5f6;border:1px dashed #b5bcc3}
+.purchase-price[data-price-state=unknown] .purchase-price-included .purchase-price-amount{color:#727c84;font-size:20px}
+.purchase-price-surcharge{display:block;margin-top:8px;color:#596970;font-size:12px;font-weight:500;overflow-wrap:anywhere}
+.purchase-price[data-price-state=charged] .purchase-price-surcharge{color:#286345}
+.purchase-price-footnote{display:block;color:#78828a;font-size:11px;font-weight:400;line-height:1.5;margin-top:8px;overflow-wrap:anywhere}
+.purchase-price-compact{margin:12px 0 4px}
+.purchase-price-compact .purchase-price-status{gap:5px 8px;margin-bottom:7px}
+.purchase-price-compact .purchase-price-excluded,.purchase-price-compact .purchase-price-included{padding:8px;gap:5px}
+.purchase-price-compact .purchase-price-excluded .purchase-price-amount{font-size:14px}
+.purchase-price-compact .purchase-price-included .purchase-price-amount{font-size:18px}
+.purchase-price-compact .purchase-price-label,.purchase-price-compact .purchase-price-meaning{font-size:11px}
+.purchase-price-compact .purchase-price-surcharge{font-size:11px;margin-top:6px}
+.purchase-price-reference{margin:14px 0;padding-top:10px;border-top:1px solid #e3e8eb}
+.purchase-price-fixtures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.purchase-price-fixtures>article{min-width:0;padding:14px;border:1px solid #dce3e8;border-radius:10px;background:#fff}
+.purchase-price-fixtures h2{font-size:15px;margin:0 0 10px}
+@media(max-width:900px){.purchase-price-fixtures{grid-template-columns:1fr}}
+</style>
+<style>body{background:#f5f7f5;color:#1a322b;word-break:keep-all}
+header{height:74px;padding:0 max(5%,calc((100% - 1140px)/2))}
+header a{color:#245841;text-decoration:none;font-weight:600}
+main{width:min(90%,1140px);margin:30px auto 60px}
+#hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding:32px 4%;border-radius:22px;background:radial-gradient(ellipse at bottom left,#20624b,transparent 68%),#103e33;color:white}
+#hero small{color:#c9ec99;font-weight:700;letter-spacing:2px}
+#hero h1{font-size:38px;color:white;margin:12px 0 0;letter-spacing:-2px}
+#hero p{color:#deede6;line-height:1.7;margin:10px 0 22px}
+#hero #notice{margin:15px 0 0;color:#c4dbd1;font-size:13px}
+#hero #notice.error{color:#ffcc99}
+#hero button{border-radius:10px;padding:12px 16px;font-size:14px;font-weight:700;height:auto}
+#load{background:#dbf69d;color:#17392f;border:none}
+#demo{background:transparent;color:white;border:1px solid #73978c}
+#hero button:hover{filter:brightness(.91)}
+#calc,#desk{background:white;color:#183e31;border-radius:16px;padding:24px;border:1px solid #dfe7e1}
+#calc h2{font-size:18px;margin:0 0 15px}
+#calc label{display:flex;align-items:center;gap:8px;font-size:13px}
+#price{margin:6px 0 12px;width:100%;font-size:19px;padding:10px;height:auto}
+#calc .check input{width:16px;height:16px;accent-color:#245b44}
+.bill{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;border-top:1px solid #e6ebe7;margin-top:14px;padding-top:14px;gap:6px}
+#total{font-size:19px}#fee{text-align:right;color:#60726c;font-size:12px;margin-top:5px}
+#desk{margin:22px 0;min-height:260px}
+#tools,#modes,#controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#tools{justify-content:space-between;border-bottom:1px solid #e1e7e4;padding-bottom:14px}
+#modes button,#clear{padding:9px 13px;border:0;background:#f1f5f2;color:#475e55;border-radius:9px}
+#modes [aria-pressed=true]{background:#19563f;color:white}
+#controls{margin-top:16px}#controls>*{width:auto;max-width:100%;min-width:0}#controls select:first-child{flex:1 1 200px}
+#meta,#help{color:#53675f;line-height:1.7}#help{padding:0 10px}#help summary{cursor:pointer;font-weight:bold}
+#view .blank{text-align:center;padding:32px 0;color:#63766c;line-height:2}
+.blank strong{display:block;color:#244636;font-size:17px}
+#view{overflow-wrap:anywhere}#view p{line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:780px){#hero{grid-template-columns:1fr;padding:22px;gap:18px}#desk,#calc{padding:15px}#hero button{padding:11px 9px;font-size:13px}header .brand strong{font-size:15px}header a{font-size:12px}#view .auction-browser{grid-template-columns:minmax(0,1fr)}#view .auction-list{max-height:340px}#controls>*{flex:1 1 100%}#modes button{padding:8px;font-size:12px}main{margin-top:16px}}
+#meta label{display:block;margin-bottom:8px}#meta select{display:block;width:100%;margin-top:4px}body{min-width:0}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#144c3b"/><path fill="#effbaf" d="M19 32v-6l-9 1 1-3-6-6 4-1-1-6 7 4-1-8 3 2 3-6 3 6 3-2-1 8 7-4-1 6 4 1-6 6 1 3-9-1v6z"/></svg><strong>메이플 매물 분석실</strong></div><a href="https://auction.maplestory.nexon.com/" target="_blank" rel="noreferrer">메이플 옥션 ↗</a></header>
+<main>
+<div id="hero"><div><small>MAPLE AUCTION　 /　 WEB 1.3</small>
+<h1>매물 분석</h1><p>수집기에서 내보낸 JSON을 열어 장비 옵션과 거래 가격을 비교하세요.</p>
+<button id="load">＋　JSON 불러오기</button> <button id="demo">예시로 둘러보기</button>
+<input type="file" accept=".json,application/json" multiple hidden id="files">
+<p id="notice" role="status">여기에 파일을 놓아도 됩니다. 자료는 이 탭에서만 처리하며 새로고침하면 사라집니다.</p></div>
+<section id="calc"><h2>구매 비용 계산기</h2>
+<label for="price">등록가 (메소)</label><input id="price" inputmode="numeric" value="1,000,000,000" maxlength="21">
+<label class="check"><input type="checkbox" id="world"> W 표시 매물 · 관세 10% 환산</label>
+<div class="bill">총 부담 환산액 <strong id="total" aria-live="polite"></strong></div><div id="fee"></div></section></div>
+<section id="desk">
+<div id="tools"><div id="modes"></div><button id="clear" hidden>모두 비우기</button></div>
+<div id="controls" hidden><select id="batch" aria-label="수집 페이지"></select><input type="search" id="query" placeholder="장비명 검색" aria-label="장비명 검색"><select id="order" aria-label="정렬"><option value="0">원래 순서</option><option value="1">등록가 낮은순</option><option value="-1">등록가 높은순</option></select></div>
+<p id="meta"></p><div id="view"></div>
+</section>
+<details id="help"><summary>어떤 파일을 불러올 수 있나요?</summary>
+<p>확장 프로그램의 현재 매물, 과거 판매 기록, 제작용 검색 결과, 구매 검토 또는 비교 JSON을 선택하세요. 여러 파일을 함께 열 수 있습니다. 제작용 자료는 매물 목록에서 따로 확인할 수 있습니다.</p>
+<p>시세 비교에서는 현재 매물과 판매 기록을 한 페이지씩 선택합니다. 월드 범위나 수집 시각 등 근거가 부족하면 판정을 보류합니다. 로그인된 옥션의 자동 수집은 기존 확장 프로그램에서 진행하세요.</p></details>
+</main>
+<script>(function (root) {
+  'use strict';
+  const common = ['보스 몬스터 데미지 % 증가','몬스터 방어율 무시','데미지 %증가','공격력 %증가','마력 %증가','올스탯 %증가','STR %증가','DEX %증가','INT %증가','LUK %증가','크리티컬 확률 증가','상태 이상 내성 증가','모든 속성 내성 증가','크리티컬 데미지 증가','스킬 재사용 대기시간 감소','아이템 획득 확률 증가','최대 HP %증가','최대 MP %증가','공격력 증가','마력 증가'];
+  const flat = ['STR 증가','DEX 증가','INT 증가','LUK 증가','최대 HP 증가','최대 MP 증가','올스탯 증가','4차 이하 스킬 레벨 증가','공격 시 HP 회복','공격 시 MP 회복'];
+  const catalog = {
+    '잠재능력': [...common, ...['헤이스트','미스틱 도어','샤프 아이즈','하이퍼 바디','컴뱃 오더스','어드밴스드 블레스','윈드 부스터'].map(x=>`<쓸만한 ${x}> 스킬`), ...flat,'HP 회복 아이템 및 스킬 효율 증가','메소 획득량 증가'],
+    '에디셔널 잠재능력': [...common,...flat,...['STR','DEX','INT','LUK'].map(x=>`캐릭터 9레벨 당 ${x} 증가`),'HP 회복 아이템 및 스킬 효율 증가','메소 획득량 증가'],
+    '추가 옵션': ['STR','DEX','INT','LUK','공격력','마력','보스 데미지 %','데미지 %','올스탯 %','최대 HP','최대 MP','착용 제한 레벨 감소'],
+    '주문서 강화': ['STR 증가','DEX 증가','INT 증가','LUK 증가','최대 HP 증가','최대 MP 증가','공격력 증가','마력 증가']
+  };
+  const grades = ['전체','없음','레어','에픽','유니크','레전드리'];
+  const ranges = { price: ['가격',9999999999999], level:['레벨',300], star:['스타포스',30], scroll:['주문서 강화 잔여 횟수',100], scissors:['가위 사용 횟수',100], ring:['특수 스킬 반지 레벨',10] };
+  const normalize = text => String(text ?? '').replace(/\s+/g,' ').trim();
+  function integer(value, label, max = Number.MAX_SAFE_INTEGER) {
+    if (value === '' || value == null) return null;
+    const s = String(value).trim();
+    if (!/^\d+$/.test(s) || !Number.isSafeInteger(Number(s)) || Number(s)>max) throw new Error(`${label}: 0부터 ${max.toLocaleString('ko-KR')}까지의 정수를 입력하세요.`);
+    return Number(s);
+  }
+  function validate(raw) {
+    const keyword = normalize(raw.keyword);
+    if (!keyword || keyword.length>100) throw new Error('아이템 이름을 1~100자로 입력하세요.');
+    if (!['buy','price'].includes(raw.mode)) throw new Error('현재 매물 또는 시세를 선택하세요.');
+    if (!['방어구','무기'].includes(raw.category)) throw new Error('현재 버전은 방어구와 무기를 지원합니다.');
+    const result = {keyword, mode:raw.mode, category:raw.category, ranges:{}, grades:{}, options:{}};
+    if(raw.accessoryMain){
+      if(!['STR','DEX','INT','LUK'].includes(raw.accessoryMain))throw Error('장신구 주스탯을 확인하세요.');
+      result.accessoryMain=raw.accessoryMain;
+    }
+    if(raw.potentialExtractable===true)result.potentialExtractable=true;
+    if(raw.additionalExtractable===true)result.additionalExtractable=true;
+    for (const [key,[label,max]] of Object.entries(ranges)) {
+      const pair = raw.ranges?.[key] || {};
+      const min = integer(pair.min,`${label} 최솟값`,max), high = integer(pair.max,`${label} 최댓값`,max);
+      if (min!==null && high!==null && min>high) throw new Error(`${label}: 최솟값이 최댓값보다 큽니다.`);
+      result.ranges[key]={min,max:high};
+    }
+    for (const label of ['잠재등급','에디셔널 등급']) {
+      const grade = raw.grades?.[label] || '전체';
+      if (!grades.includes(grade)) throw new Error(`지원하지 않는 ${label}입니다.`);
+      result.grades[label]=grade;
+    }
+    for (const [label,names] of Object.entries(catalog)) {
+      const group=raw.options?.[label] || {rows:[],sum:true};
+      if (!Array.isArray(group.rows) || group.rows.length>3) throw new Error(`${label}은 최대 3개까지 입력하세요.`);
+      const rows=group.rows.map(row=>{
+        if (!names.includes(row.name)) throw new Error(`지원하지 않는 ${label}: ${row.name}`);
+        const value=integer(row.value,`${label} 최솟값`,999999);
+        if (value===null || value<1) throw new Error(`${label}의 최솟값은 1 이상이어야 합니다.`);
+        return {name:row.name,value};
+      });
+      if (new Set(rows.map(x=>x.name)).size!==rows.length) throw new Error(`${label}에 같은 옵션을 중복해서 넣을 수 없습니다.`);
+      result.options[label]={rows,sum:group.sum!==false};
+    }
+    return result;
+  }
+  function parseMesos(text) {
+    let s=normalize(text).replace(/,/g,'').replace(/\s*메소$/,'').replace(/\s/g,'');
+    if (!s || !/^(?:(\d+)조)?(?:(\d+)억)?(?:(\d+)만)?(\d+)?$/.test(s)) return null;
+    const match=s.match(/^(?:(\d+)조)?(?:(\d+)억)?(?:(\d+)만)?(\d+)?$/);
+    const value=Number(match[1]||0)*1e12+Number(match[2]||0)*1e8+Number(match[3]||0)*1e4+Number(match[4]||0);
+    return Number.isSafeInteger(value)?value:null;
+  }
+  function totalCount(text) {
+    const m=String(text).match(/검색\s*결과\s*([\d,]+)건/);
+    return m?Number(m[1].replace(/,/g,'')):null;
+  }
+  function quota(text) {
+    const m=normalize(text).match(/검색 횟수\s*(\d+)\s*\/\s*(\d+)/);
+    return m?{used:Number(m[1]),limit:Number(m[2])}:null;
+  }
+  function salesFilters(raw,policy='similar') {
+    if(!['similar','matching'].includes(policy))throw Error('판매 기록 검색 기준을 확인하세요.');
+    return validate(policy==='matching'?{...raw,mode:'price'}:{keyword:raw.keyword,category:raw.category,mode:'price'});
+  }
+  function formatMesos(value){
+    if(typeof value!=='number'||!Number.isFinite(value))return '—';
+    let remaining=Math.round(Math.abs(value));
+    if(!Number.isSafeInteger(remaining))return '—';
+    const parts=[];
+    for(const [unit,label] of [[1e12,'조'],[1e8,'억'],[1e4,'만'],[1,'']]){
+      const amount=Math.floor(remaining/unit);
+      if(amount)parts.push(`${amount}${label}`);
+      remaining%=unit;
+    }
+    return (value<0&&parts.length?'-':'')+(parts.join(' ')||'0');
+  }
+  // Persist only public search controls, never arbitrary URL parameters.
+  function publicParameters(input){
+    const values=typeof input?.get==='function'?input:new URLSearchParams(input||{});
+    const result={};
+    for(const name of ['keyword','page','limit','searchTab','sortType','itemCategory','isExactMatch']){
+      const value=values.get(name);
+      if(typeof value==='string'&&value.length<=100)result[name]=value;
+    }
+    return result;
+  }
+  const exportField=(key,value)=>key==='sourceParameters'?publicParameters(value):value;
+  const api={catalog,grades,ranges,normalize,validate,parseMesos,totalCount,quota,salesFilters,formatMesos,publicParameters,exportField};
+  root.MapleCore=api;
+  if (typeof module!=='undefined') module.exports=api;
+})(globalThis);
+</script>
+<script>(function(root){
+ 'use strict';
+ const METHOD='auction-row-dom-w-v1',SIGNATURE='green-w-svg-22x23-v1';
+ const normalize=x=>String(x??'').replace(/\s+/g,' ').trim();
+ const all=(node,s)=>Array.from(node?.querySelectorAll?.(s)||[]);
+ const attr=(node,k)=>node?.getAttribute?.(k);
+ function evidence(card,mode,listedPriceMeso,options={}){
+   const C=root.MapleCore||(typeof require==='function'?require('./core.js'):null);
+   const currency=all(card,'p').filter(p=>normalize(p.textContent)==='메소');
+   const images=all(card,'img[alt]').filter(i=>normalize(attr(i,'alt')));
+   const marker=mode==='buy'?'시세검색':mode==='price'?'구매검색':null;
+   const scrollName=options.kind==='single-transfer-scroll'?'잠재능력 전승 스크롤':
+     options.kind==='single-flame-transfer-scroll'?'추가옵션 전승 스크롤':null;
+   const singleScroll=scrollName!==null;
+   // Cash cards show both unit and bundle prices. Only the observed one-scroll
+   // shape is accepted; never divide an unverified bundle into a cheap unit.
+   const cashShape=singleScroll&&mode==='buy'&&images.length===1&&attr(images[0],'alt')===scrollName&&all(card,'p').filter(p=>/^\d+개$/.test(normalize(p.textContent))).length===1&&all(card,'p').some(p=>normalize(p.textContent)==='1개')&&all(card,'p').some(p=>normalize(p.textContent)==='개당')&&currency.length===2;
+   const priceShape=singleScroll?cashShape:currency.length===1;
+   const completeCard=Boolean(marker&&images.length===1&&priceShape&&Number.isSafeInteger(listedPriceMeso)&&listedPriceMeso>0&&currency.every(p=>C?.parseMesos(normalize(p.previousElementSibling?.textContent))===listedPriceMeso)&&all(card,'button').some(b=>normalize(b.textContent)===marker));
+   const svgs=all(card,'svg');let matched=0,suspect=0;
+   for(const svg of svgs){
+     const view=normalize(attr(svg,'viewBox')||attr(svg,'viewbox'));
+     const paths=all(svg,'path'),letter=paths.some(p=>normalize(attr(p,'d')).startsWith('M6.17394 7.87779'));
+     const border=paths.some(p=>String(attr(p,'stroke')).toUpperCase()==='#A0B63A');
+     const shape=view==='0 0 24 25'&&attr(svg,'width')==='22'&&attr(svg,'height')==='23';
+     if(shape&&letter&&border)matched++;else if(letter||border||view==='0 0 24 25')suspect++;
+   }
+   // Only a complete, known row can establish absence. Incomplete/changed icons
+   // are not evidence that this is a same-world transaction.
+   const known=completeCard&&suspect===0&&matched<=1;
+   return {method:METHOD,signature:SIGNATURE,matched:known?matched===1:null,completeCard,
+     reason:!completeCard?'incomplete-or-unrecognized-auction-card':suspect||matched>1?'ambiguous-or-changed-w-badge':matched?'verified-w-badge':'verified-complete-card-without-w-badge'};
+ }
+ function calculate(listedPriceMeso,crossWorld,ev,mode){
+   const validPrice=Number.isSafeInteger(listedPriceMeso)&&listedPriceMeso>0;
+   const verified=ev?.method===METHOD&&ev.signature===SIGNATURE&&ev.completeCard===true&&typeof crossWorld==='boolean'&&ev.matched===crossWorld&&['buy','price'].includes(mode);
+   const known=validPrice&&verified,world=known?crossWorld:null;
+   const surcharge=known?(world?Math.floor(listedPriceMeso/10)+(listedPriceMeso%10?1:0):0):null;
+   const total=known?listedPriceMeso+surcharge:null,safe=total===null||Number.isSafeInteger(total);
+   return {crossWorld:safe?world:null,rate:known&&safe?(world?0.10:0):null,listedPriceMeso:validPrice?listedPriceMeso:null,
+     surchargeMesoEquivalent:safe?surcharge:null,totalMesoEquivalent:safe?total:null,
+     status:known&&safe?(world?'verified-cross-world':'verified-same-world'):'unknown',evidence:ev||{method:METHOD,signature:SIGNATURE,matched:null,completeCard:false,reason:'no-row-dom-evidence'},
+     meaning:known&&safe?(mode==='buy'?(world?'other-world-listing':'same-world-listing'):(world?'cross-world-trade':'same-world-trade')):'unconfirmed'};
+ }
+ function capture(card,mode,listedPriceMeso,options){const ev=evidence(card,mode,listedPriceMeso,options);return calculate(listedPriceMeso,ev.matched,ev,mode);}
+ function quote(row,mode='buy'){
+   const stored=row?.purchaseCost,ev=stored?.evidence||row?.crossWorldEvidence;
+   const world=typeof row?.crossWorld==='boolean'?row.crossWorld:stored?.crossWorld;
+   if(row?.crossWorld!==undefined&&stored?.crossWorld!==undefined&&row.crossWorld!==stored.crossWorld)return calculate(row.priceMesos,null,{...ev,matched:null,reason:'conflicting-stored-world-evidence'},mode);
+   return calculate(row?.priceMesos,world,ev,mode);
+ }
+ const total=(row,mode='buy')=>quote(row,mode).totalMesoEquivalent;
+ function maxListedForTotal(budget,row,mode='buy'){
+   const q=quote(row,mode);if(q.status==='unknown'||!Number.isFinite(budget)||budget<0)return null;
+   const cap=Math.floor(budget);if(!Number.isSafeInteger(cap))return null;if(!q.crossWorld)return cap;
+   let n=Math.floor(cap/1.1);const cost=x=>x+Math.floor(x/10)+(x%10?1:0);
+   while(cost(n)>cap)n--;while(cost(n+1)<=cap)n++;return n;
+ }
+ const key=row=>{const q=quote(row);return JSON.stringify([q.crossWorld,q.status,q.evidence.method,q.evidence.signature,q.evidence.matched]);};
+ function assertUnchanged(row,card,mode){const next=capture(card,mode,row.priceMesos),old=quote(row,mode);if(next.crossWorld!==old.crossWorld||next.status!==old.status||next.evidence.completeCard!==old.evidence.completeCard)throw Error('매물의 W 배지 또는 월드 거래 정보가 수집 도중 바뀌었습니다.');}
+ function label(row,mode='buy',format=x=>String(x)){
+   const q=quote(row,mode),raw=Number.isSafeInteger(row?.priceMesos)?format(row.priceMesos)+' 메소':'미확인';
+   const kind=mode==='price'?'판매 표시가':'등록가';
+   if(q.status==='unknown')return `${kind} ${raw} · 월드 거래 미확인 · 총부담 미산정`;
+   const world=mode==='price'?(q.crossWorld?'W · 타서버 간 거래':'동일 서버 거래'):(q.crossWorld?'W · 타서버 매물':'동일 서버 매물');
+   return `${kind} ${raw} · ${world} · 총부담 환산 ${format(q.totalMesoEquivalent)} 메소${q.crossWorld?' (10% 관세 환산 포함)':''}`;
+ }
+ root.MaplePurchaseCost={capture,quote,total,key,assertUnchanged,label,calculate,maxListedForTotal};
+ if(typeof module!=='undefined')module.exports=root.MaplePurchaseCost;
+})(globalThis);
+</script>
+<script>(function(root){
+ 'use strict';
+ const P=root.MaplePurchaseCost,C=root.MapleCore;
+ const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
+ function amount(value){
+   const n=el('strong',null,'purchase-price-amount');
+   if(value===null||!Number.isFinite(value)){n.append(el('span','미확인'));return n;}
+   for(const part of C.formatMesos(value).split(/\s+/))n.append(el('span',part,'purchase-price-number'));
+   n.append(el('small','메소','purchase-price-unit'));return n;
+ }
+ function footnote(){return el('small','관세는 메이플포인트로 지불 · 금액은 메소 환산','purchase-price-footnote');}
+ function render(row,mode='buy',options={}){
+   const q=P.quote(row,mode),known=q.status!=='unknown',charged=known&&q.crossWorld;
+   const box=el('span',null,'purchase-price'+(options.compact?' purchase-price-compact':''));
+   box.dataset.priceState=known?(charged?'charged':'free'):'unknown';box.setAttribute('role','group');box.setAttribute('aria-label','관세 제외·포함 가격');
+   const status=el('span',null,'purchase-price-status');
+   const badge=el('span',known?(charged?'W 관세 10%':'관세 없음'):'관세 미확인','purchase-price-badge');
+   const meaning=known?(mode==='price'?(charged?'타서버 간 거래':'동일 서버 거래'):(charged?'타서버 매물':'동일 서버 매물')):'거래 월드 미확인';
+   status.append(badge,el('span',meaning,'purchase-price-meaning'));box.append(status);
+   const grid=el('span',null,'purchase-price-grid');
+   for(const [label,value,cls] of [['관세 제외',q.listedPriceMeso,'purchase-price-excluded'],['관세 포함',q.totalMesoEquivalent,'purchase-price-included']]){
+     const cell=el('span',null,cls);cell.append(el('span',label,'purchase-price-label'),amount(value));grid.append(cell);
+   }
+   box.append(grid,el('span',!known?'추가 부담 미확인':charged?`+ 관세 10% ${C.formatMesos(q.surchargeMesoEquivalent)} 메소`:'추가 부담 0메소','purchase-price-surcharge'));
+   if(options.footnote)box.append(footnote());return box;
+ }
+ root.MaplePurchasePriceUI={render,footnote};
+})(globalThis);
+</script>
+<script>// Catalog from the equipment tooltips. Slots exclude Golden Hammers.
+// The auction uses the armor search form for these exact item names.
+(function(root){
+ 'use strict';
+ const catalog={
+   '블랙빈 마크':[135,'눈장식',6,10],
+   '도미네이터 펜던트':[140,'펜던트',6,10],
+   '데이브레이크 펜던트':[140,'펜던트',6,10],
+   '골든 클로버 벨트':[140,'벨트',4,10],
+   '트와일라이트 마크':[140,'얼굴장식',4,10],
+   '가디언 엔젤 링':[160,'반지',3,10],
+   '여명의 가디언 엔젤 링':[160,'반지',3,10],
+   '마이스터링':[140,'반지',2,null],
+   '마력이 깃든 안대':[160,'눈장식',4,5],
+   '루즈 컨트롤 머신 마크':[160,'얼굴장식',6,5],
+   '고통의 근원':[160,'펜던트',6,5],
+   '거대한 공포':[200,'반지',3,5],
+   '몽환의 벨트':[200,'벨트',4,5],
+   '커맨더 포스 이어링':[200,'귀고리',7,5],
+   '컴플리트 언더컨트롤':[200,'기계 심장',10,5],
+   '황홀한 악몽':[250,'반지',4,5],
+   '근원의 속삭임':[250,'반지',4,5],
+   '굶주리는 핏빛 원혼':[250,'눈장식',5,5]
+ };
+ const names=Object.freeze(Object.keys(catalog));
+ const compact=n=>String(n||'').replace(/\s/g,'');
+ const aliases=new Map(names.map(n=>[compact(n),n]));
+ const canonical=n=>aliases.get(compact(n))||null;
+ function item(name,main){
+   name=canonical(name);
+   if(!name||main!=null&&!['STR','DEX','INT','LUK'].includes(main))return null;
+   const [level,slot,slots,maximum]=catalog[name];
+   return {name,level,slot,slots,maximum,main,power:main==='INT'?'마력':'공격력',
+     flame:!['반지','기계 심장'].includes(slot),accessory:true,maxStar:level===135?20:30};
+ }
+ function infer(filters){
+   const stats=new Set(filters.accessoryMain?[filters.accessoryMain]:[]);
+   for(const kind of ['잠재능력','에디셔널 잠재능력']){
+     for(const row of filters.options?.[kind]?.rows||[]){
+       const m=/^(STR|DEX|INT|LUK) %증가$/.exec(row.name);
+       if(m)stats.add(m[1]);
+     }
+   }
+   return stats.size===1?[...stats][0]:null;
+ }
+ root.MapleAccessories=Object.freeze({names,item,canonical,infer});
+ if(typeof module!=='undefined')module.exports=root.MapleAccessories;
+})(globalThis);
+
+</script>
+<script>(function(root){
+  'use strict';
+  const finite=n=>typeof n==='number'&&Number.isFinite(n);
+  const integer=n=>Number.isSafeInteger(n)&&n>=0;
+  const sources={
+    guide:'https://maplestory.nexon.com/Guide/N23GameInformation/Articles/374',
+    update:'https://maplestory.nexon.com/News/Update/813',
+    chaos:'https://maplestory.nexon.com/Guide/OtherProbability/game/gameOrderSheet',
+    trace:'https://namu.moe/w/주문의%20흔적'
+  };
+  // Reference values for ordinary 120+ armor, not gloves, accessories or weapons.
+  // Identification is a match to final numbers, never proof of the scroll history.
+  const armor={100:{stat:3,hp:30,defense:3},70:{stat:4,hp:70,defense:5},30:{stat:7,hp:120,defense:10},15:{stat:10,hp:170,defense:15}};
+  const trace250={100:850,70:1100,30:1325,15:1560};
+  const chaosDistribution=[[0,.183827],[1,.330081],[2,.238669],[3,.138661],[4,.049438],[6,.059324]];
+  const fixedBonuses=Object.freeze({diligence:10,guild:4,protection:4,fever:true});
+  const defaults={rate:15,tracePrice:null,traceCount:trace250[15],...fixedBonuses,half:false};
+  // Item cards also load this module without the potential-cost tables.
+  const armorName=/^에테르넬 (메이지|나이트|아처|시프|파이렛)(슈즈|팬츠|케이프|코트)$/;
+  const slots={슈즈:'신발',팬츠:'하의',케이프:'망토',코트:'상의'};
+  const mainStats={메이지:'INT',나이트:'STR',아처:'DEX',시프:'LUK'};
+  function equipmentLevel(d){
+    const m=d?.requiredLevelText?.match(/^Lv\.\s*(\d+)(?:\s*\(\s*(\d+)\s*[−-]\s*(\d+)\s*\))?$/);
+    if(!m||m[2]&&Number(m[2])-Number(m[3])!==Number(m[1]))return null;
+    return Number(m[2]||m[1]);
+  }
+  function armorProfile(row,main){
+    const d=row?.details;
+    if(equipmentLevel(d)!==250||d.name&&d.name!==row.name)return null;
+    const m=armorName.exec(row.name);
+    if(!m&&row.name!=='에테르넬 메이지햇')return null;
+    const slot=m?slots[m[2]]:'모자';
+    const stat=m?mainStats[m[1]]||(['STR','DEX'].includes(main)?main:null):'INT';
+    if(!stat||main!=null&&main!==stat)return null;
+    if(d.category?.length&&(!d.category.includes('방어구')||!d.category.includes(slot)))return null;
+    return {main:stat,power:stat==='INT'?'마력':'공격력',slot};
+  }
+  // Base-only tooltip rows have no component tuple. Compare the displayed
+  // total with observed bases in the six-customs and top10 organized.json
+  // snapshots. A missing/failed breakdown on an upgraded stat stays unknown.
+  function baseOnly(row,stat){
+    if(stat.breakdownDisplayed!==false||stat.scroll!==null||!finite(stat.total)||stat.unit!=='flat'||stat.sumMatches===false||stat.unknownComponents?.length)return false;
+    const m=armorName.exec(row.name);
+    if(!m||equipmentLevel(row.details)!==250)return false;
+    const [,job,part]=m;
+    if(part==='케이프')return stat.total===({STR:50,DEX:50,INT:50,LUK:50,'공격력':9,'마력':9,'방어력':600})[stat.name];
+    if(part==='팬츠'&&!['시프','나이트','파이렛'].includes(job)||part==='코트'&&job!=='파이렛')return false;
+    const shoe=part==='슈즈',value=shoe?55:50;
+    const stats=job==='시프'?{DEX:value,LUK:value}:job==='메이지'?{INT:value,LUK:value}:{STR:value,DEX:value};
+    return stat.total===({...stats,'방어력':325,[job==='메이지'?'마력':'공격력']:shoe?12:6,...(shoe?{'이동속도':10,'점프력':7}:{})})[stat.name];
+  }
+  function chaosRemainder(values,expected,count=1){
+    const gains={},ordinary=new Set(['STR','DEX','INT','LUK','공격력','마력','방어력','이동속도','점프력']);
+    // With rolls in {0,1,2,3,4,6}, every sum from 0 through 6n is
+    // attainable except 6n-1. HP and MP use units of ten.
+    for(const name of new Set([...Object.keys(values),...Object.keys(expected)])){
+      const value=(values[name]??0)-(expected[name]??0);gains[name]=value;
+      if(value===0)continue;
+      const scale=['최대 HP','최대 MP'].includes(name)?10:ordinary.has(name)?1:null;
+      if(scale===null||!integer(value/scale)||value/scale>6*count||value/scale===6*count-1)return null;
+    }
+    const powers=['공격력','마력'].filter(name=>gains[name]===6*count);
+    return powers.length?{gains,powers}:null;
+  }
+  function state(row){
+    const d=row?.details,s=d?.scrollEnhancement;
+    if(!s||!['successful','remaining','recoverable'].every(k=>integer(s[k])))throw Error('주문서 성공·잔여·복구 횟수를 확인해야 합니다.');
+    const n=s.successful+s.remaining+s.recoverable;
+    if(n<1||n>30)throw Error('현재 확인된 주문서 횟수는 1~30회 범위여야 합니다.');
+    if(integer(d.upgradeCount)&&d.upgradeCount!==s.successful)throw Error('아이템 이름과 주문서 성공 횟수가 다릅니다.');
+    return {n,s:s.successful,r:s.remaining,f:s.recoverable};
+  }
+  function analyze(row,{main,power}={}){
+    if(root.MapleAccessories?.item(row?.name)&&root.MapleAccessoryScroll)
+      return root.MapleAccessoryScroll.analyze(row,{main,power});
+    const profile=armorProfile(row,main);
+    main??=profile?.main??(row?.name?.startsWith('에테르넬 파이렛')?null:'INT');
+    power??=profile?.power??(main==='INT'?'마력':'공격력');
+    const d=row?.details,out={main,power,label:'주문서 상태 미확인',candidates:[],averagePower:null,averageMain:null,notes:[],sources};
+    try{Object.assign(out,state(row));}catch(e){out.notes.push(e.message);return out;}
+    out.full=out.r===0&&out.f===0;
+    out.label=out.full?'전체 횟수 성공 · 작 종류 미확인':out.r===0?'횟수 소진 · 복구 가능':'주문서 강화 진행 중';
+    const stats=d.stats||[],values={};let reliable=row.detailStatus==='complete'&&stats.length>0;
+    for(const x of stats){
+      if(x.unit!=='flat'){
+        if(x.scroll!=null&&x.scroll!==0||x.sumMatches===false||x.unknownComponents?.length)reliable=false;
+        continue;
+      }
+      if(Object.hasOwn(values,x.name)){reliable=false;continue;}
+      if(baseOnly(row,x)){values[x.name]=0;continue;}
+      if(!finite(x.scroll)||x.sumMatches===false||x.unknownComponents?.length){reliable=false;continue;}
+      values[x.name]=x.scroll;
+    }
+    out.gains=values;out.reliable=reliable;
+    if(out.s>0){if(finite(values[power]))out.averagePower=values[power]/out.s;if(finite(values[main]))out.averageMain=values[main]/out.s;}
+    if(!out.s){out.label=out.f?'성공한 작 없음 · 실패 횟수 복구 필요':'주문서 강화 전';return out;}
+    if(!reliable){out.notes.push('구성값이 없는 능력치를 0으로 가정하지 않습니다. 작 종류 추정을 보류합니다.');return out;}
+    const level=equipmentLevel(d);
+    const category=d.category||[];
+    const chaosEligible=category.includes('방어구')&&!stats.some(x=>x.unit!=='flat'&&x.scroll!==null&&x.scroll!==0);
+    if(chaosEligible&&out.s===1){const c=chaosRemainder(values,{});if(c)out.candidates.push({kind:'chaos-first',chaosCount:1,chaosGains:c.gains,powers:c.powers,confidence:'inferred'});}
+    if(level>=120&&level<=250&&category.includes('방어구')&&category.some(x=>['모자','상의','하의','한벌옷','신발','망토','어깨장식','방패'].includes(x))){
+      for(const [rate,ref]of Object.entries(armor))for(const stat of ['STR','DEX','INT','LUK']){
+        const expected={[stat]:ref.stat*out.s,'최대 HP':ref.hp*out.s,'방어력':ref.defense*out.s};
+        // The fourth successful trace grants one attack OR magic point.
+        for(const bonus of out.s>=4?['공격력','마력']:[null]){
+          const target={...expected};if(bonus)target[bonus]=1;
+          if([...new Set([...Object.keys(values),...Object.keys(target)])].every(k=>(values[k]||0)===(target[k]||0)))out.candidates.push({kind:'trace',rate:Number(rate),stat,bonus,confidence:'inferred'});
+        }
+      }
+      if(chaosEligible&&out.s>1){
+        const traceCount=out.s-1;
+        for(const [rate,ref]of Object.entries(armor))for(const stat of ['STR','DEX','INT','LUK']){
+          const expected={[stat]:ref.stat*traceCount,'최대 HP':ref.hp*traceCount,'방어력':ref.defense*traceCount};
+          // Require at least four trace successes for the known +1 bonus;
+          // the three-trace boundary is left unresolved rather than guessed.
+          if(traceCount===3)continue;
+          for(const bonus of traceCount>=4?['공격력','마력']:[null]){
+            const target={...expected};if(bonus)target[bonus]=1;
+            const c=chaosRemainder(values,target);
+            if(c)out.candidates.push({kind:'chaos-first-trace',rate:Number(rate),stat,bonus,traceCount,chaosCount:1,chaosGains:c.gains,powers:c.powers,confidence:'inferred'});
+          }
+        }
+      }
+    }
+    if(chaosEligible&&out.s>1&&out.full){
+      const c=chaosRemainder(values,{},out.s);
+      if(c)out.candidates.push({kind:'chaos',chaosCount:out.s,chaosGains:c.gains,powers:c.powers,confidence:'inferred'});
+    }
+    if(out.candidates.length===1){
+      const c=out.candidates[0];
+      out.wrongStat=!!main&&!!(c.stat&&c.stat!==main||c.bonus&&c.bonus!==power||c.powers&&!c.powers.includes(power));
+      if(c.kind==='trace')out.label=`주흔 ${c.rate}% ${out.full?'완작':'작'} 추정 · ${c.stat}`;
+      else if(c.kind==='chaos')out.label=`놀긍 ${c.powers.join('/')} +6 완작 추정 · ${out.s}회`;
+      else {
+        out.label=c.kind==='chaos-first-trace'?`놀긍 첫작 + ${c.rate}% ${out.full?'완작':'작 · 미완성'} 추정 · ${c.stat}`:`놀긍 첫작 추정 · ${c.powers.join('/')} +6${out.full?' · 전체 횟수 성공':' · 미완성'}`;
+        out.notes.push(`놀긍 1회 ${c.powers.join('/')} +6${c.traceCount?` + 주흔 ${c.rate}% ${c.traceCount}회`:''} 조합과 수치가 일치합니다.${c.bonus?' 주흔 공/마 +1 보너스를 분리해 계산했습니다.':''}`);
+        out.notes.push('‘첫작’은 추정 조합의 표기입니다. 실제 강화 순서와 리턴 사용 여부는 수집 정보만으로 확인할 수 없습니다.');
+      }
+      if(out.wrongStat)out.label+=` · ${main}/${power} 불일치`;
+    }
+    else if(out.averagePower!==null&&out.averageMain!==null)out.label=`${display(out.averagePower)}/${display(out.averageMain)}작 수치 · ${out.full?'전체 횟수 성공':'미완성'} · 종류 미확인`;
+    out.notes.push('평균은 툴팁의 주문서 증가분 ÷ 성공 횟수입니다. 혼합작·리턴 사용 이력은 최종 수치만으로 확정할 수 없습니다.');
+    if(out.candidates.some(x=>x.kind==='trace'))out.notes.push('주흔 참고표와 표시된 구성값이 일치합니다. 같은 수치의 혼합작 가능성이 있어 추정으로 표시합니다.');
+    if(out.full)out.notes.push('현재 표시된 횟수를 모두 성공했습니다. 황금망치 등으로 추가 가능한 횟수까지 확인한 것은 아닙니다.');
+    return out;
+  }
+  function display(n){return Number(n.toFixed(2)).toString();}
+  function settings(input={}){
+    const c={...defaults,...input};
+    if(![15,30,70,100].includes(c.rate))throw Error('지원하는 주흔 확률을 선택하세요.');
+    if(input.traceCount===undefined)c.traceCount=trace250[c.rate];
+    for(const [key,max]of [['diligence',10],['guild',4],['protection',4]])if(!finite(c[key])||c[key]<0||c[key]>max)throw Error('손재주·길드 보너스 범위를 확인하세요.');
+    // Fixed user policy also supersedes old saved zero-bonus settings.
+    Object.assign(c,fixedBonuses);
+    if(!finite(c.tracePrice)||c.tracePrice<0)throw Error('주문의 흔적 1개 가격을 입력하세요.');
+    if(!integer(c.traceCount)||c.traceCount<1)throw Error('장비와 주문서에 맞는 평시 1회 주흔 소모량을 입력하세요.');
+    for(const key of ['cleanSlatePrice','innocencePrice'])if(c[key]!=null&&(!finite(c[key])||c[key]<=0||!integer(Math.ceil(c[key]))))throw Error('순백·이노센트의 구매 단가를 확인하거나 비워 두세요.');
+    c.p=Math.min(1,((c.fever?{15:25,30:45,70:95,100:100}[c.rate]:c.rate)+c.diligence+c.guild)/100);
+    c.g=c.protection/100;
+    const unit=amount=>Math.ceil(Math.floor(amount*(c.half ? .5 : 1))*c.tracePrice);
+    c.rollCost=unit(c.traceCount);c.restoreCost=unit(20000);c.resetCost=unit(12000);c.arcCost=unit(24000);
+    for(const k of ['rollCost','restoreCost','resetCost','arcCost'])if(!integer(c[k]))throw Error('주문서 비용 범위를 초과했습니다.');
+    return c;
+  }
+  // scroll_cost_v5.py and scroll_cost_v7.py compare all supplier pairs.
+  // For any fixed threshold the required counts do not depend on the supplier,
+  // so minimizing each mean per success separately gives the same policy.
+  function suppliers(c,starforce){
+    const source=(name,price,success=1)=>({name,price:Math.ceil(price),success,meanPerSuccess:Math.ceil(price)/success});
+    let restore=source('주흔 순백 100%',c.restoreCost);
+    let reset=starforce>0?source('아크 이노센트 100%',c.arcCost):source('이노센트 100%',c.resetCost);
+    if(c.cleanSlatePrice!=null){
+      const bought=source('순백의 주문서 10%',c.cleanSlatePrice,.1);
+      if(bought.meanPerSuccess<restore.meanPerSuccess)restore=bought;
+    }
+    if(!starforce&&c.innocencePrice!=null){
+      const bought=source('이노센트 주문서 50%',c.innocencePrice,.5);
+      if(bought.meanPerSuccess<reset.meanPerSuccess)reset=bought;
+    }
+    return {restore,reset};
+  }
+  function binomial(n,p){const a=Array(n+1).fill(0);a[0]=1;for(let i=0;i<n;i++)for(let j=i+1;j>=0;j--)a[j]=(a[j]||0)*(1-p)+(j?a[j-1]*p:0);return a;}
+  function random(seed=0x5343524c){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+  function geometric(p,rng){return p===1?1:Math.floor(Math.log1p(-rng())/Math.log1p(-p))+1;}
+  function simulate(draw,samples=30000){
+    const rng=random(),a=new Float64Array(samples);let sum=0;
+    for(let i=0;i<samples;i++){const cost=draw(rng);if(!integer(cost))throw Error('주문서 비용 계산 범위를 초과했습니다.');a[i]=cost;sum+=cost;}a.sort();
+    const at=Math.ceil(samples*.6)-1,delta=Math.ceil(1.96*Math.sqrt(samples*.6*.4));
+    return {cost:a[at],probability:.6,samples,method:'fixed-seed-simulation',interval:[a[Math.max(0,at-delta)],a[Math.min(samples-1,at+delta)]],sampleMean:sum/samples};
+  }
+  const cache=new Map();
+  function memo(key,fn){if(cache.has(key))return cache.get(key);const result=fn();if(cache.size>=80)cache.delete(cache.keys().next().value);cache.set(key,result);return result;}
+  function tracePlans(initial,config,{resetFirst=false,starforce=0,samples=30000}={}){
+    const {n}=initial,c=settings(config);if(!integer(starforce))throw Error('스타포스 보존 여부를 확인하세요.');
+    if(![initial.s,initial.r,initial.f].every(integer)||initial.s+initial.r+initial.f!==n||n<1||n>30)throw Error('주문서 횟수가 올바르지 않습니다.');
+    if(!integer(samples)||samples<100||samples>100000)throw Error('모의 강화 횟수가 올바르지 않습니다.');
+    return memo(JSON.stringify(['trace',initial,c,resetFirst,starforce>0,samples]),()=>{
+      const supply=suppliers(c,starforce),reset=supply.reset.meanPerSuccess,denom=1-(1-c.p)*c.g,q=c.p/denom;
+      const pay=(source,rng)=>source.price*geometric(source.success,rng);
+      // Policies: consume all available slots; reset below threshold, otherwise
+      // finish exclusively with clean slates. No early-abort policy is claimed.
+      const clean=(s,r)=>{const need=n-s;return need*c.rollCost/c.p+(n-s-r+need*(1-c.p)*(1-c.g)/c.p)*supply.restore.meanPerSuccess;};
+      function mean(threshold,s,r){
+        const full=binomial(n,q);let restart=0,finish=0;
+        for(let k=0;k<=n;k++){if(k<threshold)restart+=full[k];else finish+=full[k]*clean(k,0);}
+        if(1-restart<1e-10)return Infinity;
+        const fresh=(n*c.rollCost/denom+restart*reset+finish)/(1-restart);
+        let result=r*c.rollCost/denom;
+        binomial(r,q).forEach((prob,k)=>{result+=prob*(s+k<threshold?reset+fresh:clean(s+k,0));});return result;
+      }
+      const start=resetFirst?{s:0,r:n}:initial,upfront=resetFirst?reset:0;
+      const policies=Array.from({length:n+1},(_,threshold)=>({threshold,mean:upfront+mean(threshold,start.s,start.r)}));
+      const best=policies.slice(1).filter(x=>Number.isFinite(x.mean)).reduce((a,b)=>!a||b.mean<a.mean?b:a,null);
+      function quote(policy){
+        const draw=rng=>{let s=start.s,r=start.r,total=resetFirst?pay(supply.reset,rng):0,phase=policy.threshold===0?'clean':'initial',steps=0;
+          while(s<n){if(++steps>200000)throw Error('초기화 반복이 너무 많은 조건입니다. 결과를 잘라내지 않고 계산을 중단했습니다.');
+            if(!r){if(phase==='initial'&&s<policy.threshold){total+=pay(supply.reset,rng);s=0;r=n;continue;}phase='clean';total+=pay(supply.restore,rng);r++;}
+            total+=c.rollCost;if(rng()<c.p){s++;r--;}else if(rng()>=c.g)r--;
+          }return total;};
+        return {...policy,p60:simulate(draw,samples),resetFirst,...supply,resetType:supply.reset.name,policyBasis:'평균 비용 기준 · 잔여 횟수 소진 시점에만 초기화 판단'};
+      }
+      return {config:c,initial,clean:quote(policies[0]),restart:best?quote(best):null,thresholds:policies,notes:['초기화 기준은 잔여 횟수 소진 시점의 평균 비용을 최소화한 값입니다. P60 자체를 최소화한 전략은 아닙니다.']};
+    });
+  }
+  function chaosPlan(initial,{success=1,returnMode=false,scrollCost=300000000,restoreCost=0,resetCost=0,restoreSuccess=1,resetSuccess=1,resetFirst=false,samples=30000}={}){
+    if(![.6,1].includes(success)||![1,.1].includes(restoreSuccess)||![1,.5].includes(resetSuccess)||![scrollCost,restoreCost,resetCost].every(integer))throw Error('놀긍 확률과 비용을 확인하세요.');
+    if(!integer(samples)||samples<100||samples>100000)throw Error('모의 강화 횟수가 올바르지 않습니다.');
+    const {n}=initial;if(![initial.s,initial.r,initial.f].every(integer)||n!==initial.s+initial.r+initial.f||n<1||n>30)throw Error('주문서 횟수가 올바르지 않습니다.');
+    const start=resetFirst?{s:0,r:n,f:0}:initial,need=n-start.s,p=success*(returnMode?.059324:1),cost=scrollCost+(returnMode?400000000:0);
+    return memo(JSON.stringify(['chaos',initial,success,returnMode,scrollCost,restoreCost,resetCost,restoreSuccess,resetSuccess,resetFirst,samples]),()=>{
+      const mean=(resetFirst?resetCost/resetSuccess:0)+need*cost/p+(start.f+(returnMode?0:need*(1-p)/p))*restoreCost/restoreSuccess;
+      const p60=simulate(rng=>{
+        let attempts=0,total=resetFirst?geometric(resetSuccess,rng)*resetCost:0;
+        for(let i=0;i<need;i++)attempts+=geometric(p,rng);
+        const recover=start.f+(returnMode?0:attempts-need);
+        for(let i=0;i<recover;i++)total+=geometric(restoreSuccess,rng)*restoreCost;
+        return total+attempts*cost;
+      },samples);
+      return {mean,p60,probability:p,returnMode,success,resetFirst,expectedAttempts:need/p,expectedReturnUses:returnMode?need/p:0,initial,notes:[returnMode?'공/마 +6만 채택합니다. 주스탯 평균 2 또는 3 이상을 보장하는 비용은 아닙니다.':'상승량을 가리지 않고 성공분을 채택하며 실패 횟수는 순백으로 복구합니다.',...(success===.6&&returnMode?['60% 주문서의 옵션별 분포는 공개된 100% 놀긍 표와 같다고 가정합니다.']:[])]};
+    });
+  }
+  function projectedGains(n,main,power,rate,first){
+    const t=n-(first?1:0),ref=armor[rate];
+    const gains={[main]:t*ref.stat,'최대 HP':t*ref.hp,'방어력':t*ref.defense};
+    if(t>=4)gains[power]=1;
+    for(const [k,v] of Object.entries(first||{}))if(v)gains[k]=(gains[k]||0)+v;
+    return gains;
+  }
+  // Follow research/eternal-six-customs-2026-12-01/completion.py. Preserve a
+  // matching +6 chaos first success only on a no-reset route. An incompatible
+  // existing scroll must be cleared before pricing the target trace work.
+  function plansFor(row,config,{main,samples=30000,manual=false}={}){
+    const profile=armorProfile(row,main);
+    if(!profile)throw Error('지원하는 에테르넬 250제 방어구와 주스탯을 확인하세요.');
+    if(row.detailStatus!=='complete')throw Error('상세 수집을 완료한 매물에서 계산해 주세요.');
+    const initial=state(row),a=analyze(row,profile),starforce=row.details.starforce;
+    if(!manual&&a.full&&!a.wrongStat)return null;
+    if(!integer(starforce))throw Error('스타포스 보존 여부를 확인해야 합니다.');
+    if(!manual&&initial.s>0&&!a.reliable)throw Error('기존 주문서 수치 미확인 · 초기화 여부를 직접 선택하세요.');
+    if(!initial.s&&Object.values(a.gains).some(v=>v!==0))throw Error('주문서 성공 횟수와 증가 수치가 일치하지 않습니다.');
+    if(!manual&&!(config?.tracePrice>0))throw Error('작 비용 계산을 위해 주문의 흔적 1개 가격을 입력하세요.');
+    const c=settings(config),offers=[],notes=[],supply=suppliers(c,starforce);
+    if(!manual&&!c.rollCost)throw Error('주흔 단가와 반값 적용 후 소모량을 확인하세요.');
+    const base={itemName:row.name,main:a.main,power:a.power,automatic:!manual,config:{...config},
+      signature:JSON.stringify([row.details.scrollEnhancement,row.details.stats,starforce])};
+    const matched=a.candidates.length===1&&!a.wrongStat?a.candidates[0]:null;
+    const keep=!initial.s||matched&&(matched.kind==='chaos-first'||matched.rate===c.rate);
+    function addTrace(resetFirst){
+      const first=!resetFirst&&matched?.chaosGains||null;
+      const q=tracePlans(initial,c,{resetFirst,starforce,samples});
+      for(const v of [q.clean,q.restart]){
+        if(!v||first&&v.threshold)continue;
+        const start=resetFirst?`${v.resetType}로 초기화`:first?`놀긍 첫작 ${a.power} +6 유지`:initial.s?'현재 주흔작 유지':'주흔작 시작';
+        const finish=v.threshold?`${v.resetType} 병행`:'순백으로 완성';
+        offers.push({...base,workKind:first?'chaos-first-trace':'trace',rate:c.rate,
+          projectedGains:projectedGains(initial.n,a.main,a.power,c.rate,first),
+          label:`${start} · ${c.rate}% ${a.main} 주흔 · ${finish}`,
+          cost:v.p60.cost,mean:v.mean,evidence:{...v,preserveChaosFirst:!!first,successProbability:c.p,rollCost:c.rollCost},
+          notes:[...(v.threshold?[`잔여 횟수 소진 후 성공 ${v.threshold}회 미만이면 ${v.resetType}로 초기화합니다.`,...q.notes]:[]),
+            ...(resetFirst?['초기화로 지워지는 기존 작의 가치 차이는 별도로 검토하세요.']:[]),
+            ...(first?['놀긍 첫작 추정 수치를 유지하기 위해 초기화하지 않습니다.']:!resetFirst&&initial.s?['표시된 증가분이 목표 주흔작과 일치합니다.']:[])]});
+      }
+    }
+    if(keep&&!a.full)addTrace(false);
+    if(!keep)notes.push(`기존 작이 목표 ${a.main}/${a.power} 작과 일치하지 않거나 미확인 상태여서 주흔 경로는 초기화 비용부터 계산합니다.`);
+    if(!keep||manual&&(initial.s>0||initial.f>0))addTrace(true);
+    if(manual){
+      const x=row.details.stats?.find(x=>x.name===a.power&&x.unit==='flat');
+      for(const resetFirst of [false,true]){
+        if(resetFirst?!initial.s&&!initial.f:a.full)continue;
+        const hasPower=x&&x.total>0&&x.sumMatches!==false&&!x.unknownComponents?.length&&(!resetFirst||baseOnly(row,x)||
+          [x.base,x.starforce,x.additional].every(finite)&&x.base+x.starforce+x.additional>0);
+        if(!hasPower){notes.push(`${resetFirst?'초기화 후':'현재'} ${a.power} 보유 여부를 확인하지 못해 해당 놀긍 경로는 보류합니다.`);continue;}
+        for(const success of [1,.6])for(const returnMode of [false,true]){
+          const q=chaosPlan(initial,{success,returnMode,scrollCost:success===1?300000000:500000,
+            restoreCost:supply.restore.price,restoreSuccess:supply.restore.success,resetCost:supply.reset.price,resetSuccess:supply.reset.success,resetFirst,samples});
+          offers.push({...base,workKind:'chaos',rate:null,
+            label:`${resetFirst?supply.reset.name+'로 초기화':'현재 성공분 유지'} · 놀긍 ${success*100}% · ${returnMode?'남은 횟수 '+a.power+' +6 리턴':'떡작 + 실패분 순백 복구'}`,
+            cost:q.p60.cost,mean:q.mean,evidence:{...q,...supply},
+            notes:[...q.notes,...(!resetFirst&&initial.s?['기존 성공분은 그대로 인정합니다. 기존 작의 종류에 따라 혼합작이 될 수 있습니다.']:[])]});
+        }
+      }
+    }
+    return {offers,notes,config:c,...supply};
+  }
+  function completionPlan(row,config,options={}){
+    const q=plansFor(row,config,{...options,manual:false});
+    if(!q)return null;
+    return q.offers.reduce((best,next)=>next.mean<best.mean?next:best);
+  }
+  root.MapleScroll={analyze,armorProfile,completionPlan,plansFor,state,settings,tracePlans,chaosPlan,defaults,fixedBonuses,trace250,armor,chaosDistribution,sources,display};
+  if(typeof module!=='undefined')module.exports=root.MapleScroll;
+})(globalThis);
+</script>
+<script>// Accessory-specific scroll signatures and quotes. Final gains can match
+// more than one sequence, including combinations of different scrolls.
+(function(root){
+  'use strict';
+  const sources=Object.freeze({
+    update:'https://maplestory.nexon.com/News/Update/813',
+    probabilities:'https://maplestory.nexon.com/Guide/OtherProbability/game/gameOrderSheet',
+    exceptional:'https://maplestory.nexon.com/News/Update/699',
+    trace:'https://www.namu.moe/w/메이플스토리/주문서%20강화',
+    counts:'https://maple.dwjeong.com/encyclopedia/equipment-starforce-and-scroll-enhancement'
+  });
+  // Ordinary accessory counts agreed by the two reference tables above.
+  // Never substitute the level-250 armor setting or interpolate missing rows.
+  const traceTable={140:{100:125,70:160,30:195},160:{100:185,70:240,30:285},200:{100:360,70:470,30:560}};
+  const traceCount=(level,rate)=>traceTable[level]?.[rate]??null;
+  const gainsByRate={100:2,70:3,30:5};
+  const stats=['STR','DEX','INT','LUK'],powers=['공격력','마력'];
+  const integer=n=>Number.isSafeInteger(n)&&n>=0;
+  const scrolls=()=>root.MapleScroll||(typeof require==='function'?require('./scroll.js'):null);
+  const accessories=()=>root.MapleAccessories||(typeof require==='function'?require('./accessories.js'):null);
+  const allStats=n=>Object.fromEntries(stats.map(k=>[k,n]));
+  const heart='기계 심장';
+  // Unsplit base-only HP/MP lines observed in the November sales and the
+  // class-replay tooltips. An unexplained flat line is never assumed zero.
+  const plain={
+    '가디언 엔젤 링':{'최대 MP':200},'여명의 가디언 엔젤 링':{'최대 MP':200},
+    '골든 클로버 벨트':{'최대 MP':150},'몽환의 벨트':{'최대 MP':150},'거대한 공포':{'최대 MP':250},
+    '커맨더 포스 이어링':{'최대 HP':500,'최대 MP':500},'컴플리트 언더컨트롤':{'최대 HP':1250},
+    '황홀한 악몽':{'최대 MP':500},'근원의 속삭임':{'최대 MP':500}
+  };
+  function breakdown(row,successful,name){
+    const values={},list=row.details.stats;
+    if(!Array.isArray(list)||!list.length)return null;
+    for(const x of list){
+      if(!x?.name||x.unknownComponents?.length||x.sumMatches===false)return null;
+      if(x.unit!=='flat'){
+        if(x.scroll!=null&&x.scroll!==0)return null;
+        continue;
+      }
+      if(Object.hasOwn(values,x.name))return null;
+      if(x.scroll===null&&x.breakdownDisplayed===false&&integer(x.total)&&
+         (!successful||plain[name]?.[x.name]===x.total))values[x.name]=0;
+      else if(integer(x.scroll))values[x.name]=x.scroll;
+      else return null;
+    }
+    return Object.keys(values).length?values:null;
+  }
+  function chaosGain(k,n,count){
+    const scale=['최대 HP','최대 MP'].includes(k)?10:
+      [...stats,...powers,'방어력','이동속도','점프력'].includes(k)?1:null;
+    // Per success the allowed steps are 0,1,2,3,4,6. Only 6n-1 is
+    // unattainable in the interval 0..6n.
+    return !!scale&&integer(n/scale)&&n/scale<=6*count&&n/scale!==6*count-1;
+  }
+  function classify(a){
+    const {s,gains:g,main,power,slot}=a;
+    const positive=Object.entries(g).filter(([,n])=>n>0);
+    const matches=expected=>Object.keys(expected).length===positive.length&&positive.every(([k,v])=>expected[k]===v);
+    const mark=(work,label,stat=main,used=power)=>{
+      a.wrongStat=stat!==main||used!==power;
+      a.work=a.wrongStat?'wrong':work;
+      a.label+=' · '+label+(a.wrongStat?' · '+main+'/'+power+' 불일치':'');
+    };
+    if(slot===heart){
+      for(const k of powers){
+        if(g[k]>=9*s&&g[k]<=11*s&&matches({...allStats(3*s),[k]:g[k]}))
+          return mark('magical','매지컬 '+k+' 수치',main,k);
+      }
+      return;
+    }
+    if(a.name==='도미네이터 펜던트'&&matches({...allStats(s*3),'최대 HP':s*40,'최대 MP':s*40,
+        '공격력':s*3,'마력':s*3,'방어력':s*25,'이동속도':s*3,'점프력':s*2}))
+      return mark('dominator','비틀린 시간의 파편 수치');
+    if(slot==='귀고리')for(const stat of stats){
+      const k=stat==='INT'?'마력':'공격력';
+      if(matches({[stat]:3*s,[k]:5*s,...(stat==='STR'?{'최대 HP':150*s}:{})}))
+        return mark('ear-10','귀 장식 10% '+stat+' 수치',stat,k);
+    }
+    for(const k of powers){
+      if(positive.length===1&&g[k]>=2*s&&g[k]<=5*s){
+        const premium=g[k]>=4*s;
+        if(g[k]===4*s)a.notes.push('회당 +4는 일반 악세서리 주문서로도 가능합니다.');
+        return mark(premium?'premium-4':'accessory',(premium?'프리미엄 ':'')+'악세서리 '+k+' +'+g[k]+' 수치',main,k);
+      }
+    }
+    for(const [rate,gain] of Object.entries(gainsByRate)){
+      for(const stat of stats)if(matches({[stat]:s*gain}))return mark('trace-'+rate,'주흔 '+rate+'% '+stat+' 수치',stat);
+    }
+    if(matches(allStats(3*s)))return mark('trace-all-30','주흔 30% 올스탯 수치');
+    for(const k of [power,...powers.filter(x=>x!==power)]){
+      if(g[k]===6*s&&positive.every(([name,n])=>chaosGain(name,n,s)))
+        return mark('chaos-6','놀긍 '+k+' 회당 +6 수치',main,k);
+      if(s>1&&g[k]>=6+4*(s-1)&&g[k]<=6+5*(s-1)&&positive.length>1&&
+        positive.every(([name,n])=>name===k||chaosGain(name,n,1)))
+        return mark('chaos-premium','놀긍 '+k+' +6 및 프리미엄 혼합 가능',main,k);
+    }
+  }
+  function analyze(row,{main,power}={}){
+    const a={name:row?.name,main,power,label:'주문서 상태 미확인',full:false,work:'unknown',wrongStat:false,
+      reliable:false,notes:[],sources,candidates:[],averageMain:null,averagePower:null};
+    try{
+      const item=accessories()?.item(row?.name,main),d=row?.details;
+      if(!item||!d||d.name&&d.name!==row.name||power&&power!==item.power)throw Error('장신구 이름·주스탯·공격력 종류를 확인하세요.');
+      const {slot,level,slots}=item;
+      Object.assign(a,{name:item.name,main:item.main,power:item.power,slot,level,slots});
+      if(d.category?.length&&!d.category.includes(slot))throw Error('장비 부위가 다릅니다.');
+      if(d.requiredLevelText){
+        const m=d.requiredLevelText.match(/^Lv\.\s*(\d+)(?:\s*\(\s*(\d+)\s*[−-]\s*(\d+)\s*\))?$/);
+        if(!m||Number(m[2]||m[1])!==level||m[2]&&level-Number(m[3])!==Number(m[1]))throw Error('장비 레벨이 다릅니다.');
+      }
+      if(!integer(slots)||!slots)throw Error('주문서 슬롯을 확인할 수 없습니다.');
+      const initial=scrolls().state(row);
+      Object.assign(a,initial);
+      a.label=a.s+'/'+a.n+'작';
+      if(a.n!==slots)throw Error('표시된 주문서 횟수가 관찰된 '+slots+'회와 달라 황금망치 등 추가 확인이 필요합니다.');
+      a.full=!a.f&&!a.r;
+      a.label+=a.full?' · 완작':' · 잔여 '+a.r+'회 · 복구 '+a.f+'회';
+      if(!stats.includes(item.main))throw Error('장신구 주스탯을 선택하세요.');
+      if(/익셉셔널(?!\s*:\s*없음)|성장\s*레벨|이그드라실의\s*축복|주문서\s*강화\s*불가/.test(d.rawText||''))
+        throw Error('특수 강화나 제한 사항이 있어 일반 주문서 증가분 확인이 필요합니다.');
+      a.gains=breakdown(row,a.s,a.name);
+      if(row.detailStatus!=='complete'||!a.gains)throw Error('주문서 증가분의 구성값 또는 상세 수집이 불완전합니다.');
+      if(!a.s&&Object.values(a.gains).some(n=>n!==0))throw Error('주문서 성공 횟수와 수치가 다릅니다.');
+      a.reliable=true;
+      if(!a.s){a.work='none';return a;}
+      if(integer(a.gains[a.main]))a.averageMain=a.gains[a.main]/a.s;
+      if(integer(a.gains[a.power]))a.averagePower=a.gains[a.power]/a.s;
+      classify(a);
+      if(a.work==='unknown')a.label+=' · 작 종류 미확인';
+      a.notes.push('최종 증가분으로 추정합니다. 혼합 작과 리턴 사용 이력은 확정할 수 없습니다.');
+    }catch(e){a.notes.push(e.message);a.label+=' · '+e.message;}
+    return a;
+  }
+  function materials(S,input,stars){
+    // A cash scroll itself consumes no traces. Only a restore/reset needs
+    // a trace quote or the corresponding priced alternative.
+    const c=S.settings({...input,rate:100,tracePrice:input.tracePrice??0,traceCount:1});
+    const offer=(name,price,success=1)=>price>0?{name,price:Math.ceil(price),success,mean:Math.ceil(price)/success}:null;
+    const best=(a,b)=>!a||b&&b.mean<a.mean?b:a;
+    return {
+      restore:best(offer('주흔 순백 100%',c.restoreCost),offer('순백의 주문서 10%',c.cleanSlatePrice,.1)),
+      reset:stars>0?offer('아크 이노센트 100%',c.arcCost):
+        best(offer('이노센트 100%',c.resetCost),offer('이노센트 주문서 50%',c.innocencePrice,.5))
+    };
+  }
+  function completionPlan(row,input={},options={}){
+    const a=analyze(row,options),S=scrolls();
+    if(a.full&&!a.wrongStat)return {cost:0,mean:0,work:a.work,label:a.label,notes:a.notes,full:true,wrongStat:a.wrongStat};
+    if(!a.reliable)throw Error(a.notes[0]||'주문서 상태 확인 필요');
+    const {n,s,r,f,main,power,level}=a,initial={n,s,r,f},starforce=row.details.starforce;
+    const method=input.accessoryMethod??'premium',samples=options.samples??30000,isHeart=a.slot===heart;
+    if(!integer(starforce))throw Error('스타포스 보존 여부를 확인하세요.');
+    if(!['premium','trace','chaos'].includes(method))throw Error('장신구 작 설정을 확인하세요.');
+    if(isHeart&&method!=='premium')throw Error('기계 심장은 매지컬 100% 경로만 지원합니다.');
+    if(s&&a.work==='unknown')throw Error('기존 작의 종류와 초기화 가능 여부를 확인하세요.');
+    const base={itemName:a.name,main,power,full:true,wrongStat:false,sources};
+    if(method==='trace'){
+      const rate=input.rate;
+      if(![30,70,100].includes(rate))throw Error('장신구 주흔은 30%, 70%, 100%만 지원합니다.');
+      if(input.accessoryTraceCount!=null&&(
+        input.accessoryLevel!=null&&input.accessoryLevel!==level||
+        input.accessoryRate!=null&&input.accessoryRate!==rate))
+        throw Error('장신구 레벨 또는 성공률이 변경되었습니다. 주흔 소모량을 다시 확인하세요.');
+      const count=input.accessoryTraceCount??traceCount(level,rate);
+      if(!integer(count)||!count)throw Error(level+'제 장신구의 평시 주흔 소모량을 확인해 입력하세요.');
+      if(!(input.tracePrice>0))throw Error('주문의 흔적 1개 가격이 필요합니다.');
+      const work='trace-'+rate,resetFirst=!!s&&a.work!==work;
+      const q=S.tracePlans(initial,{...input,traceCount:count},{resetFirst,starforce,samples});
+      if(!q.config.rollCost)throw Error('반값 적용 후 주흔 소모량을 확인하세요.');
+      const v=q.restart&&q.restart.mean<q.clean.mean?q.restart:q.clean;
+      return {...base,work,workKind:'trace',rate,cost:v.p60.cost,mean:v.mean,resetFirst,
+        label:(resetFirst?v.resetType+' 초기화 · ':'')+rate+'% '+main+' 주흔 · '+n+'회 완성',
+        evidence:{...v,traceCount:count,rollCost:q.config.rollCost,successProbability:q.config.p,half:q.config.half},
+        notes:[...q.notes,input.accessoryTraceCount!=null?'직접 입력한 장신구 주흔 소모량 적용':'장신구 레벨별 주흔 소모량 참고표 적용']};
+    }
+    const chaos=method==='chaos',work=chaos?'chaos-6':isHeart?'magical':'premium-4';
+    const mix=!chaos&&!isHeart&&(a.work==='chaos-premium'||a.work==='chaos-6'&&s===1);
+    const compatible=!s||a.work===work||mix;
+    const {restore,reset}=materials(S,input,starforce);
+    const rollCost=chaos?300000000:60000000;
+    const label=chaos?'놀긍 100% '+power+' +6 리턴':(isHeart?'매지컬 ':'프리미엄 악세서리 ')+power+' 100%';
+    if(a.wrongStat&&!reset)throw Error('다른 스탯으로 작된 장신구의 초기화 비용 미확인 · '+(starforce?'아크 이노센트용 주흔 단가 필요':'이노센트 또는 주흔 단가 필요'));
+    const offers=[];
+    for(const resetFirst of [false,true]){
+      // Preserve compatible successes. With failures only, compare restoring
+      // the exhausted slots with starting from scratch.
+      if(resetFirst){
+        if(!reset||compatible&&(!f||s>0))continue;
+      }else if(!compatible||f&&!restore)continue;
+      if(chaos){
+        const x=row.details.stats.find(v=>v.name===power&&v.unit==='flat');
+        if(!x||!(x.total>0)||resetFirst&&!(x.total-a.gains[power]>0))continue;
+      }
+      // All three meso scrolls succeed with certainty. Reuse the existing
+      // guaranteed-roll simulator for purchased 10%/50% supplies and returns.
+      const {p60,mean,probability}=S.chaosPlan(initial,{success:1,returnMode:chaos,scrollCost:rollCost,
+        restoreCost:restore?.price,restoreSuccess:restore?.success,resetCost:reset?.price,resetSuccess:reset?.success,
+        resetFirst,samples});
+      const keep=mix&&!resetFirst;
+      offers.push({...base,work:keep?'chaos-premium':work,cost:p60.cost,mean,resetFirst,
+        label:(resetFirst?reset.name+' 초기화 · ':keep?'기존 놀긍 추정 수치 유지 · ':'')+label+' '+(resetFirst?n:n-s)+'회',
+        evidence:{p60,rollCost,returnCost:chaos?400000000:0,successProbability:probability,
+          restore:!resetFirst&&f?restore:null,reset:resetFirst?reset:null},
+        notes:['메소 주문서는 피버·주흔 반값 적용 대상에서 제외됩니다.',
+          chaos?'매 시도 리턴 비용을 포함합니다. 다른 능력치의 상승량은 보장하지 않습니다.':
+            isHeart?'매지컬은 올스탯 +3, 공·마 +9~11을 그대로 채택합니다.':'프리미엄은 공·마 +4~5를 그대로 채택합니다.']});
+    }
+    if(!offers.length)throw Error(chaos?'놀긍에 필요한 기존 '+power+'와 순백·초기화 가격을 확인하세요.':'순백·이노센트 복구 비용 또는 주흔 단가를 확인하세요.');
+    return offers.reduce((best,next)=>next.mean<best.mean?next:best);
+  }
+  root.MapleAccessoryScroll={analyze,completionPlan,traceCount,sources};
+  if(typeof module!=='undefined')module.exports=root.MapleAccessoryScroll;
+})(globalThis);
+</script>
+<script>(function(root){
+  'use strict';
+  const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
+  function table(headings,rows) {
+    const wrap=el('div',null,'detail-table-wrap'),t=el('table'),head=el('thead'),tr=el('tr');
+    for(const name of headings)tr.append(el('th',name));head.append(tr);t.append(head);const body=el('tbody');
+    for(const row of rows){const line=el('tr');for(const cell of row)line.append(el('td',cell==null?'—':String(cell)));body.append(line);}t.append(body);wrap.append(t);return wrap;
+  }
+  function render(row) {
+    const box=el('details',null,'item-details'),summary=el('summary',row.detailStatus==='complete'?'상세 옵션 보기':row.detailStatus==='partial'?'상세 옵션 · 확인 필요':'상세 수집 실패');box.append(summary);
+    const d=row.details;
+    if(!d){box.append(el('p',row.detailError||'이전 버전 결과입니다. 열린 결과 수집으로 상세 옵션을 가져오세요.','detail-warning'));return box;}
+    const heading=el('div',null,'detail-heading');heading.append(el('strong',d.displayName),el('span',d.starforce==null?'스타포스 미확인':`${d.starforce}성 / 최대 ${d.maxStarforce??'—'}성`));box.append(heading);
+    box.append(el('p',[d.category?.join(' / '),d.job,d.requiredLevelText,d.setEffect].filter(Boolean).join(' · '),'detail-meta'));
+    if(d.tradeRestrictions?.length)box.append(el('p',d.tradeRestrictions.join(' · '),'detail-meta'));
+    if(d.scissors)box.append(el('p',`가위 잔여 ${d.scissors.remaining} / ${d.scissors.maximum}회`,'detail-meta'));
+    const label=el('p','흰색: 기본 · 노란색: 스타포스 · 파란색: 주문서 · 녹색: 추가옵션','detail-legend');box.append(label);
+    box.append(table(['능력치','합계','기본','스타포스','주문서','추가옵션'],d.stats.map(s=>[s.name,s.total+(s.unit==='%'?'%':''),s.base,s.starforce,s.scroll,s.additional])));
+    box.append(el('p','— 표시는 툴팁에서 구성값을 따로 표시하지 않은 경우입니다.','hint'));
+    for(const [label,potential]of [['잠재능력',d.potential],['에디셔널 잠재능력',d.additionalPotential]]){
+      box.append(el('h3',`${label} · ${potential?.grade??'미확인'}`));const list=el('ul');for(const line of potential?.lines||[])list.append(el('li',line.text));box.append(list);
+    }
+    if(d.scrollEnhancement){const s=d.scrollEnhancement;box.append(el('p',`주문서 강화 ${s.successful}회 · 잔여 ${s.remaining}회 · 복구 가능 ${s.recoverable}회`));}
+    if(d.additionalOptionTiers?.length){box.append(el('h3','추가옵션 상세'));box.append(table(['단계','옵션'],d.additionalOptionTiers.map(x=>[x.tier,x.text])));}
+    if(d.warnings?.length)for(const warning of d.warnings)box.append(el('p',warning,'detail-warning'));
+    const raw=el('details',null,'detail-raw');raw.append(el('summary','툴팁 원문'),el('pre',d.rawText));box.append(raw);return box;
+  }
+  function tooltip(row,main){
+    const d=row.details,box=el('article',null,'auction-tooltip');
+    if(!d){box.append(el('h3',row.name),el('p',row.detailError||'상세 옵션이 없습니다. 다시 수집해 주세요.','detail-warning'));return box;}
+    const stars=el('div',null,'tooltip-stars');
+    if(Number.isInteger(d.starforce)){
+      const count=Math.min(30,Math.max(d.starforce,d.maxStarforce||0));
+      for(let start=0;start<count;start+=5){
+        const group=el('span',null,'star-group');
+        for(let i=start;i<Math.min(start+5,count);i++){const star=el('span','★',i<d.starforce?'lit':'');star.setAttribute('aria-hidden','true');group.append(star);}
+        stars.append(group);
+      }
+      stars.setAttribute('aria-label',`스타포스 ${d.starforce}성`);
+    }else stars.textContent='스타포스 미확인';
+    box.append(stars,el('h3',d.displayName||row.name,'tooltip-name'));
+    for(const line of d.tradeRestrictions||[])box.append(el('p',line,'tooltip-trade'));
+    if(d.scissors)box.append(el('p',`가위 사용 잔여 횟수: ${d.scissors.remaining??'—'} / ${d.scissors.maximum??'—'}`,'tooltip-trade'));
+    const meta=el('div',null,'tooltip-meta');meta.append(el('span',d.category?.join(' · ')||'장비'),el('strong',[d.job,d.requiredLevelText].filter(Boolean).join(' · ')));box.append(meta);
+    if(d.setEffect)box.append(el('p',d.setEffect,'tooltip-set'));
+    if(d.combatPowerChangeText)box.append(el('p',`수집 당시 전투력 증감 ${d.combatPowerChangeText}`,'tooltip-power'));
+    const stats=el('div',null,'tooltip-stats');
+    for(const stat of d.stats||[]){
+      const line=el('div',null,'tooltip-stat'),unit=stat.unit==='%'?'%':'';
+      line.append(el('span',stat.name,'stat-name'),el('strong',stat.total==null?'—':`${stat.total>=0?'+':''}${stat.total}${unit}`));
+      if(stat.breakdownDisplayed){
+        const parts=el('span',null,'stat-parts');parts.append(' (');
+        for(const [key,label] of [['base','기본'],['starforce','스타포스'],['scroll','주문서'],['additional','추가옵션']]){
+          const value=stat[key];if(value===0&&key!=='base')continue;
+          const part=el('span',value==null?' ?':`${key!=='base'&&value>=0?'+':''}${value}${unit}`,'stat-'+key);part.title=label;parts.append(part);
+        }parts.append(')');line.append(parts);
+      }stats.append(line);
+    }box.append(stats);
+    const legend=el('p',null,'tooltip-legend');for(const [key,label]of [['base','기본'],['starforce','스타포스'],['scroll','주문서'],['additional','추가옵션']])legend.append(el('span',label,'stat-'+key));box.append(legend);
+    if(d.scrollEnhancement){const x=d.scrollEnhancement;box.append(el('p',`주문서 강화 ${x.successful??'—'}회 (잔여 ${x.remaining??'—'}회, 복구 ${x.recoverable??'—'}회)`));}
+    if(root.MapleScroll){const a=MapleScroll.analyze(row,{main}),section=el('section',null,'tooltip-scroll');section.append(el('h4','주문서 작 분석'),el('p',a.label));box.append(section);}
+    for(const [label,p] of [['잠재능력',d.potential],['에디셔널 잠재능력',d.additionalPotential]]){
+      const section=el('section',null,'tooltip-potential');const grade=p?.grade||'미확인';section.dataset.grade=grade;section.append(el('h4',`${label} · ${grade}`));
+      for(const line of p?.lines||[])section.append(el('p','▪ '+line.text));
+      if(!p?.lines?.length)section.append(el('p',grade==='없음'?'잠재능력 없음':'옵션 정보 없음'));
+      box.append(section);
+    }
+    if(row.detailStatus!=='complete')box.append(el('p','일부 상세 정보를 확인하지 못했습니다.','detail-warning'));
+    for(const warning of d.warnings||[])box.append(el('p',warning,'detail-warning'));
+    const original=render(row);original.querySelector('summary').textContent='구성값 표 · 추가옵션 단계 · 원문';box.append(original);return box;
+  }
+  root.MapleDetailsUI={render,tooltip};
+})(globalThis);
+</script>
+<script>(function(root){
+ 'use strict';
+ const P=root.MaplePurchaseCost||(typeof require==='function'?require('./purchase-cost.js'):null);
+ const DAY=86400000,finite=Number.isFinite;
+ const median=a=>{const b=[...a].sort((x,y)=>x-y),m=Math.floor(b.length/2);return b.length?(b[m]+b[(b.length-1)>>1])/2:null;};
+ const mad=a=>{const m=median(a);return median(a.map(x=>Math.abs(x-m)))||0;};
+ const sorted=a=>[...a].sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)));
+ const key=x=>JSON.stringify(x);
+ const id=x=>key([x.batch.collectionId||x.batch.collectedAt,x.batch.mode,x.batch.craftRoute,x.batch.page,x.row.row]);
+ const policy={minimumPerSide:3,outlierPeers:5,outlierRatio:.5,outlierMAD:4,maxLogSpread:Math.log(1.25)};
+ function potential(p){let cooldown=0,int=0;const extra=[];for(const l of p?.lines||[]){if(l.stat==='스킬 재사용 대기시간'&&l.unit==='초')cooldown-=l.value;else if(['INT','올스탯'].includes(l.stat)&&l.unit==='%'){int+=l.value;if(l.stat==='올스탯')extra.push(['올스탯',l.value]);}else extra.push([l.stat,l.value,l.unit,l.text]);}return {cooldown,int,extra:sorted(extra)};}
+ function describe(record,target,now,combinedMatch){
+   const {row,batch}=record,d=row.details,r=d?.scissors?.remaining,m=d?.scissors?.maximum;
+   const market=batch.marketContext,purchaseCost=P.quote(row,batch.mode),price=purchaseCost.totalMesoEquivalent;
+   if(row.detailStatus!=='complete'||!d||row.name!==target.name||!market?.world||!market.scope||price===null||![5,10].includes(m)||!Number.isInteger(r)||r<0||r>m||!Number.isInteger(d.starforce))return null;
+   const date=batch.mode==='price'?Date.parse(row.date):Date.parse(batch.collectedAt),age=now-date;
+   if(!finite(age)||age<0||age>(batch.mode==='price'?90*DAY:DAY)||!['buy','price'].includes(batch.mode))return null;
+   if(batch.mode==='price'&&(!/^\d{4}-\d{2}-\d{2}$/.test(row.date||'')||new Date(date).toISOString().slice(0,10)!==row.date))return null;
+   const p=potential(d.potential),a=potential(d.additionalPotential),s=d.scrollEnhancement;
+   if(!s||!['successful','remaining','recoverable'].every(k=>Number.isInteger(s[k])&&s[k]>=0)||!d.stats?.length||!d.potential?.grade||!d.additionalPotential?.grade)return null;
+   const stats=[];
+   for(const v of d.stats){if(!finite(v.total)||v.sumMatches===false||v.unknownComponents?.length)return null;const components=[v.base,v.scroll,v.additional];if(components.every(finite))stats.push([v.name,v.unit,...components]);else if(components.every(x=>x==null)&&v.starforce==null)stats.push([v.name,v.unit,'표시 합계',v.total]);else return null;}
+   const primary=[d.starforce,p.cooldown,p.int,a.cooldown,a.int],goals=[target.star,target.potential.cooldown,target.potential.int,target.additionalPotential.cooldown,target.additionalPotential.int];
+   const core=key([row.name,d.requiredLevelText,d.category,d.job,d.potential.grade,d.additionalPotential.grade,primary.map((v,i)=>Math.min(v,goals[i])),s.successful,s.remaining,s.recoverable,sorted(d.tradeRestrictions||[])]);
+   // Keep the exact stats for identifying repeats, suspicious prices and
+   // fitting scissors curves. Only the option-price adjustment ignores flames.
+   // A flame-only stat may be entirely absent on another hat. Totals without a
+   // component breakdown must still match exactly.
+   const extras=[p.extra,a.extra,primary.map((v,i)=>Math.max(0,v-goals[i]))];
+   const bundle=key([sorted(stats),...extras]);
+   const baseAndScroll=stats.filter(v=>v[2]||v[3]).map(v=>v.slice(0,4));
+   const surplus=extras[2].slice();
+   // A retained, exact combined target has no extra percentage to charge.
+   // Keep the allocation in the raw signature and curve training sample.
+   if(combinedMatch?.(record)&&primary[2]+primary[4]===goals[2]+goals[4])surplus[2]=surplus[4]=0;
+   const optionBundle=key([sorted(baseAndScroll),p.extra,a.extra,surplus]);
+   const marketKey=key([row.name,market.world,market.scope,m]);
+   // Same fixed seven-day window for sales, same collection day for asks. Never fit a
+   // listing-to-sale price gap as a scissors or option effect.
+   const cohort=key([batch.mode,Math.floor(date/(batch.mode==='price'?7*DAY:DAY))]);
+   return {record,id:id(record),market:marketKey,mode:batch.mode,core,bundle,optionBundle,r,maximum:m,price,log:Math.log(price),purchaseCost,cohort};
+ }
+ function groups(rows,signature){const map=new Map();for(const x of rows){const k=signature(x);if(!map.has(k))map.set(k,[]);map.get(k).push(x);}return map;}
+ function trimLowOutliers(rows){
+   const excluded=new Map();
+   for(const list of groups(rows,x=>key([x.market,x.cohort,x.core,x.bundle,x.r])).values()){
+     if(list.length<policy.outlierPeers+1)continue;
+     const center=median(list.map(x=>x.log)),spread=mad(list.map(x=>x.log)),threshold=Math.max(Math.log(1/policy.outlierRatio),policy.outlierMAD*1.4826*spread);
+     for(const x of list)if(center-x.log>threshold){const ratio=Math.exp(x.log-center);excluded.set(x.id,{reason:'같은 주요 옵션·주문서/추가옵션·가위 횟수의 가격대보다 낮은 저가 이상치',peerCount:list.length-1,peerMedian:Math.round(Math.exp(center)),priceRatio:ratio});}
+   }
+   return {rows:rows.filter(x=>!excluded.has(x.id)),excluded};
+ }
+ function lowOutliers(records,{now=Date.now()}={}){
+   const seen=new Map(),raw=[],aliases=[];
+   for(const [index,record]of records.entries()){
+     const target={name:record.row.name,star:0,potential:{cooldown:0,int:0},additionalPotential:{cooldown:0,int:0}},x=describe(record,target,now);if(!x)continue;
+     // Put every observed primary option into the bundle for exact matching.
+     x.id=String(index);const fingerprint=key([x.market,x.mode,x.mode==='price'?record.row.date:null,x.core,x.bundle,x.r,x.price,record.row.priceMesos,P.key(record.row)]);
+     if(seen.has(fingerprint)){aliases.push([record.row,seen.get(fingerprint)]);continue;}
+     seen.set(fingerprint,x.id);raw.push(x);aliases.push([record.row,x.id]);
+   }
+   const {excluded}=trimLowOutliers(raw);return new Map(aliases.filter(([,id])=>excluded.has(id)).map(([row,id])=>[row,excluded.get(id)]));
+ }
+ // Nonnegative coefficients enforce increasing marginal loss toward zero:
+ // 10 uses 8/5 boundaries; 5 uses 4/3 (acceleration starts at 2). Zero has a separate jump.
+ // Magnitudes are fitted; no fixed discount percentages are supplied.
+ function basis(r,maximum=10){const high=maximum===5?4:8,low=maximum===5?3:5;return [maximum-r,Math.max(0,high-r),Math.max(0,low-r)**2,r===0?1:0];}
+ const diff=(a,b)=>a.map((x,i)=>x-b[i]);
+ const dot=(a,b)=>a.reduce((n,x,i)=>n+x*b[i],0);
+ function rank(rows){const m=rows.map(x=>x.slice());let r=0;for(let c=0;c<4&&r<m.length;c++){let p=r;for(let i=r+1;i<m.length;i++)if(Math.abs(m[i][c])>Math.abs(m[p][c]))p=i;if(Math.abs(m[p][c])<1e-8)continue;[m[p],m[r]]=[m[r],m[p]];const scale=m[r][c];for(let j=c;j<4;j++)m[r][j]/=scale;for(let i=r+1;i<m.length;i++){const v=m[i][c];for(let j=c;j<4;j++)m[i][j]-=v*m[r][j];}r++;}return r;}
+ function fit(pairs){
+   const beta=[0,0,0,0],weights=pairs.map(p=>p.weight);
+   for(let outer=0;outer<6;outer++){
+     for(let iter=0;iter<2000;iter++){let change=0;for(let j=0;j<4;j++){let n=0,d=0;for(let i=0;i<pairs.length;i++){const p=pairs[i],v=p.x[j];n+=weights[i]*v*(p.y-dot(p.x,beta)+v*beta[j]);d+=weights[i]*v*v;}const next=d?Math.max(0,n/d):0;change=Math.max(change,Math.abs(next-beta[j]));beta[j]=next;}if(change<1e-10)break;}
+     const residual=pairs.map(p=>p.y-dot(p.x,beta)),scale=Math.max(.03,1.4826*mad(residual));
+     for(let i=0;i<pairs.length;i++)weights[i]=pairs[i].weight*Math.min(1,1.5*scale/Math.max(1e-12,Math.abs(residual[i])));
+   }
+   return beta;
+ }
+ function curve(rows,mode,reference,maximum){
+   const pairs=[],used=new Map(),counts=new Map();let spread=0;
+   for(const list of groups(rows.filter(x=>x.mode===mode),x=>key([x.cohort,x.core,x.bundle])).values()){
+     const buckets=[...groups(list,x=>x.r)].filter(([,v])=>v.length>=policy.minimumPerSide).sort((a,b)=>a[0]-b[0]);
+     const local=[];
+     for(let i=0;i<buckets.length;i++)for(let j=i+1;j<buckets.length;j++){
+       const [low,a]=buckets[i],[high,b]=buckets[j];
+       local.push({x:diff(basis(low,maximum),basis(high,maximum)),y:median(b.map(x=>x.log))-median(a.map(x=>x.log)),low,high,ids:[...a,...b].map(x=>x.id)});
+     }
+     if(!local.length)continue;
+     for(const [r,bucket]of buckets){for(const x of bucket)used.set(x.id,x);counts.set(r,(counts.get(r)||0)+bucket.length);spread=Math.max(spread,1.4826*mad(bucket.map(x=>x.log)));}
+     pairs.push(...local.map(x=>({...x,weight:1/local.length})));
+   }
+   if(!pairs.length)return {mode,reference,maximum,status:'insufficient',reason:'같은 옵션에서 가위 횟수만 다른 표본이 각 횟수별 3건 이상 필요합니다.',count:0,pairCount:0,points:[],evidence:[]};
+   const beta=fit(pairs),vectors=pairs.map(p=>p.x),dimension=rank(vectors),range=[Math.min(...counts.keys()),Math.max(...counts.keys())];
+   // Include aggregate disagreement; a constrained flat curve must not silently
+   // certify a strong reverse-price pattern as zero depreciation.
+   spread=Math.max(spread,Math.sqrt(pairs.reduce((n,p)=>n+p.weight*(p.y-dot(p.x,beta))**2,0)/pairs.reduce((n,p)=>n+p.weight,0)));
+   const valid=spread<=policy.maxLogSpread,points=[];
+   for(let r=0;r<=maximum;r++){
+     const x=diff(basis(r,maximum),basis(reference,maximum));
+     const supported=r===reference||(r>=range[0]&&r<=range[1]&&reference>=range[0]&&reference<=range[1]&&(r!==0||counts.has(0))&&(reference!==0||counts.has(0))&&rank([...vectors,x])===dimension);
+     const factor=valid&&supported?Math.exp(-dot(x,beta)):null;
+     points.push({remaining:r,factor,discount:factor===null?null:1-factor,count:counts.get(r)||0,interpolated:!counts.has(r)});
+   }
+   return {mode,reference,maximum,status:valid?'fitted':'unstable',reason:valid?null:'같은 조건의 가격 편차가 커 감가율 적용을 보류합니다.',count:used.size,pairCount:pairs.length,range,coefficients:beta,logSpread:spread,points,evidence:[...used.keys()]};
+ }
+ function build(records,target,{now=Date.now(),reference=10,combinedMatch}={}){
+   const seen=new Map(),aliases=new Map(),raw=[];
+   for(const record of records){const x=describe(record,target,now,combinedMatch);if(!x)continue;const fingerprint=key([x.market,x.mode,x.mode==='price'?record.row.date:null,x.core,x.bundle,x.r,x.price,record.row.priceMesos,P.key(record.row)]);if(seen.has(fingerprint)){aliases.set(x.id,seen.get(fingerprint));continue;}seen.set(fingerprint,x.id);raw.push(x);}
+   const cleaned=trimLowOutliers(raw),markets=new Map();
+   for(const [market,list]of groups(cleaned.rows,x=>x.market)){
+     const maximum=list[0].maximum,ref=Math.min(reference,maximum),sales=curve(list,'price',ref,maximum),asks=curve(list,'buy',ref,maximum);
+     const candidates=list.filter(x=>x.mode==='buy'&&x.record.batch.collectionRole!=='craft');
+     const anchors=groups(candidates.length?candidates:list,x=>x.optionBundle);
+     const anchor=[...anchors].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]))[0];
+     markets.set(market,{market,reference:ref,maximum,sales,asks,anchor:anchor?{bundle:anchor[0],id:anchor[1][0].id,name:anchor[1][0].record.row.name}:null,rows:list});
+   }
+   const all=new Map(raw.map(x=>[x.id,x])),optionCache=new Map();
+   function factorFor(x){
+     const market=markets.get(x.market);
+     const ref=Math.min(reference,x.maximum);
+     if(x.r===ref)return {factor:1,reference:ref,source:'reference',count:0};
+     for(const c of [market?.sales,market?.asks]){const p=c?.points.find(p=>p.remaining===x.r);if(c?.status==='fitted'&&p?.factor>0)return {factor:p.factor,reference:ref,source:c.mode==='price'?'sales':'listings',count:c.count,pairCount:c.pairCount,interpolated:p.interpolated};}
+     return {factor:null,reason:x.r===0?'가위 0회 실측 비교 자료 부족 또는 편차 큼':'해당 가위 구간의 비교 자료 부족 또는 편차 큼'};
+   }
+   function optionFor(x){
+     const m=markets.get(x.market),anchor=m?.anchor;
+     if(!anchor)return {ratio:null,reason:'옵션 비교 기준 매물 없음'};
+     if(x.optionBundle===anchor.bundle)return {ratio:1,source:'identical',count:0,anchorId:anchor.id};
+     const cacheKey=key([x.market,x.optionBundle]);if(optionCache.has(cacheKey))return optionCache.get(cacheKey);
+     for(const mode of ['price','buy']){
+       const observations=[],used=new Set();let spread=0;
+       const candidates=m.rows.filter(v=>v.mode===mode&&(v.optionBundle===x.optionBundle||v.optionBundle===anchor.bundle));
+       // Match the same scissors count as well as primary stats and period.
+       // This prevents the option estimate from absorbing scissors depreciation.
+       for(const group of groups(candidates,v=>key([v.core,v.cohort,v.r])).values()){
+         const a=group.filter(v=>v.optionBundle===x.optionBundle),b=group.filter(v=>v.optionBundle===anchor.bundle);
+         if(a.length<policy.minimumPerSide||b.length<policy.minimumPerSide)continue;
+         observations.push(median(b.map(v=>v.log))-median(a.map(v=>v.log)));for(const v of [...a,...b])used.add(v.id);
+         spread=Math.max(spread,1.4826*mad(a.map(v=>v.log)),1.4826*mad(b.map(v=>v.log)));
+       }
+       if(observations.length){spread=Math.max(spread,1.4826*mad(observations));if(spread>policy.maxLogSpread)continue;const result={ratio:Math.exp(median(observations)),source:mode==='price'?'sales':'listings',count:used.size,groupCount:observations.length,anchorId:anchor.id,evidence:[...used]};optionCache.set(cacheKey,result);return result;}
+     }
+     const result={ratio:null,reason:'가위·주요 옵션이 같고 나머지 옵션만 다른 비교 자료 부족',anchorId:anchor.id};optionCache.set(cacheKey,result);return result;
+   }
+   return {
+     forRecord(record){const recordId=aliases.get(id(record))||id(record),x=all.get(recordId),excluded=cleaned.excluded.get(recordId);if(excluded)return {excluded,scissors:{factor:null,reason:'저가 이상치로 가격 보정에서 제외'},options:{ratio:null,reason:'저가 이상치로 가격 보정에서 제외'}};if(!x)return {scissors:{factor:null,reason:'자동 보정에 필요한 상세·가위 정보 또는 최신 자료 부족'},options:{ratio:null,reason:'자동 보정 자료 미확인'}};return {scissors:factorFor(x),options:optionFor(x)};},
+     summary(){return {policy,reference,eligibleCount:raw.length,excluded:[...cleaned.excluded].map(([id,reason])=>({id,...reason})),markets:[...markets.values()].map(({rows,...m})=>({...m,anchor:m.anchor?{id:m.anchor.id,name:m.anchor.name}:null}))};}
+   };
+ }
+ root.MapleMarketAdjustments={build,basis,policy,lowOutliers};if(typeof module!=='undefined')module.exports=root.MapleMarketAdjustments;
+})(globalThis);
+</script>
+<script>(function(root){
+  'use strict';
+  const P=root.MaplePurchaseCost||(typeof require==='function'?require('./purchase-cost.js'):null);
+  const sorted=v=>JSON.stringify([...(v||[])].sort());
+  const lines=p=>sorted(p?.lines?.map(l=>l.text.trim()));
+  function differences(a,b) {
+    const reasons=[];
+    if(a.name!==b.name)reasons.push('아이템 이름 다름');
+    const x=a.details,y=b.details;
+    if(!x||!y)return ['상세 옵션 없음'];
+    if(a.detailStatus!=='complete'||b.detailStatus!=='complete'||x.warnings?.length||y.warnings?.length)reasons.push('상세 수집 미완료');
+    if(x.starforce==null||x.starforce!==y.starforce)reasons.push('스타포스 다름/미확인');
+    for(const k of ['potential','additionalPotential'])if(!x[k]?.grade||!y[k]?.grade||!x[k]?.lines?.length||x[k].grade!==y[k].grade||lines(x[k])!==lines(y[k]))reasons.push(k==='potential'?'잠재능력 다름':'에디셔널 다름');
+    if(!x.scrollEnhancement||!y.scrollEnhancement||['successful','remaining','recoverable'].some(k=>x.scrollEnhancement[k]!==y.scrollEnhancement[k]))reasons.push('주문서 강화 상태 다름');
+    if(!x.scissors||!y.scissors||x.scissors.maximum!==y.scissors.maximum||x.scissors.remaining!==y.scissors.remaining||sorted(x.tradeRestrictions)!==sorted(y.tradeRestrictions))reasons.push('교환/가위 조건 다름');
+    const sx=new Map((x.stats||[]).map(s=>[s.name+'|'+s.unit,s])),sy=new Map((y.stats||[]).map(s=>[s.name+'|'+s.unit,s]));
+    if(!sx.size||!sy.size)reasons.push('능력치 없음');
+    for(const key of new Set([...sx.keys(),...sy.keys()])) {
+      const u=sx.get(key),v=sy.get(key);
+      if(!u||!v||!Number.isFinite(u.total)||!Number.isFinite(v.total)||Math.abs(u.total-v.total)>(u.unit==='%'?1:Math.max(10,Math.abs(u.total)*0.1)))reasons.push(`${key.split('|')[0]} 차이 큼`);
+    }
+    return reasons;
+  }
+  function fingerprint(row){const d=row.details;return JSON.stringify([row.name,row.date,row.priceMesos,P.key(row),d?.starforce,lines(d?.potential),lines(d?.additionalPotential),d?.stats?.map(s=>[s.name,s.unit,s.total]).sort(),d?.scrollEnhancement,d?.scissors,sorted(d?.tradeRestrictions)]);}
+  function marketMatches(a,b){return !!a?.world&&!!a?.scope&&a.world===b?.world&&a.scope===b?.scope;}
+  function mergeCurrent(buy,pool=[]){
+    if(!buy)return buy;
+    const names=new Set([buy.requestedFilters?.keyword,...(buy.rows||[]).map(r=>r.name)]),latest=new Map();
+    for(const b of pool)if(b.mode==='buy'&&b.collectionRole==='craft'&&marketMatches(buy.marketContext,b.marketContext)){
+      const name=b.requestedFilters?.keyword||b.rows?.[0]?.name;if(!names.has(name))continue;
+      const key=JSON.stringify([name,b.craftRoute]);if(!latest.has(key)||Date.parse(b.collectedAt)>=Date.parse(latest.get(key).collectedAt))latest.set(key,b);
+    }
+    const seen=new Map(),rows=[];
+    const craftPages=pool.filter(b=>{if(b.collectionRole!=='craft'||!marketMatches(buy.marketContext,b.marketContext))return false;const name=b.requestedFilters?.keyword||b.rows?.[0]?.name,selected=latest.get(JSON.stringify([name,b.craftRoute]));return selected===b||!!b.collectionId&&b.collectionId===selected?.collectionId;});
+    for(const b of [buy,...craftPages])for(const row of b.rows||[]){
+      const source={role:b.collectionRole||'target',route:b.craftRoute,collectedAt:b.collectedAt},key=fingerprint(row);
+      if(seen.has(key)){seen.get(key).comparisonSources.push(source);continue;}
+      const value={...row,comparisonSources:[source],sourceCollectedAt:b.collectedAt};seen.set(key,value);rows.push(value);
+    }
+    return {...buy,rows,collectedCount:rows.length,comparisonMerged:true,craftCount:rows.filter(r=>r.comparisonSources.some(s=>s.role==='craft')).length};
+  }
+  function compare(buy,price,now=Date.now()) {
+    const warnings=[];
+    if(buy?.mode!=='buy'||price?.mode!=='price')return {warnings:['현재 매물과 시세 기록을 각각 수집하세요.'],rows:[]};
+    if(!marketMatches(buy.marketContext,price.marketContext))warnings.push('월드 범위를 확인할 수 없거나 서로 다릅니다. 두 화면을 같은 월드 범위에서 다시 수집하세요.');
+    const age=now-Date.parse(buy.collectedAt);
+    if(!Number.isFinite(age)||age<0||age>86400000)warnings.push('현재 매물 수집 후 24시간이 지났거나 수집 시각이 올바르지 않습니다. 다시 수집하세요.');
+    const today=Date.parse(new Date(now).toISOString().slice(0,10)),seen=new Set();let duplicates=0,excluded=0;
+    const history=(price.rows||[]).filter(r=>{
+      const date=Date.parse(r.date),elapsed=today-date;
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')||!Number.isFinite(date)||elapsed<0||elapsed>90*86400000||P.total(r,'price')===null){excluded++;return false;}
+      const key=fingerprint(r);if(seen.has(key)){duplicates++;return false;}seen.add(key);return true;
+    });
+    const adjustment=root.MapleMarketAdjustments||(typeof require==='function'?require('./market-adjustments.js'):null);
+    const outliers=adjustment?.lowOutliers([...history.map(row=>({row,batch:price})),...(buy.rows||[]).map(row=>({row,batch:{...buy,collectedAt:row.sourceCollectedAt||buy.collectedAt}}))],{now})||new Map();
+    const rows=(buy.rows||[]).map(row=>{
+      const candidates=history.filter(r=>r.name===row.name).map(r=>({row:r,differences:[...differences(row,r),...(outliers.has(r)?['저가 이상치']:[])]}));
+      const purchaseCost=P.quote(row,'buy'),cost=purchaseCost.totalMesoEquivalent;
+      const comparable=candidates.filter(c=>!c.differences.length).map(c=>c.row),values=comparable.map(r=>P.total(r,'price')).sort((a,b)=>a-b),n=values.length;
+      const median=n?(values[Math.floor((n-1)/2)]+values[Math.floor(n/2)])/2:null;
+      const discount=median&&cost!==null?(1-cost/median)*100:null;
+      let verdict='비교 근거 부족';
+      const rowAge=now-Date.parse(row.sourceCollectedAt||buy.collectedAt);
+      if(outliers.has(row))verdict='저가 이상치 · 비교 제외';
+      else if(cost===null)verdict='월드 거래 미확인 · 비교 보류';
+      else if(warnings.length||!Number.isFinite(rowAge)||rowAge<0||rowAge>86400000)verdict='비교 보류';
+      else if(n>=3){verdict=values[n-1]/values[0]>1.5?'거래 가격 편차 큼':discount>=10?'거래 중앙값보다 10% 이상 낮음':discount>0?'거래 중앙값보다 낮음':'거래 중앙값 이상';}
+      return {row,purchaseCost,priceBasis:'buyer-total-meso-equivalent',verdict,outlier:outliers.get(row)||null,count:n,median,discount,min:n?values[0]:null,max:n?values[n-1]:null,comparables:comparable,otherReferences:candidates.filter(c=>c.differences.length).sort((a,b)=>a.differences.length-b.differences.length).slice(0,3)};
+    });
+    return {warnings,rows,duplicates,excluded,lowOutliers:[...outliers].map(([row,reason])=>({name:row.name,date:row.date,priceMesos:row.priceMesos,...reason}))};
+  }
+  root.MapleCompare={compare,mergeCurrent,differences,marketMatches};
+  if(typeof module!=='undefined')module.exports=root.MapleCompare;
+})(globalThis);
+</script>
+<script>(function(root){
+  const Price=root.MaplePurchasePriceUI;
+  const e=(tag,text)=>{const x=document.createElement(tag);if(text!=null)x.textContent=text;return x;};
+  const money=n=>n==null?'—':MapleCore.formatMesos(n)+' 메소';
+  function render(target,buy,price){
+    target.replaceChildren();
+    for(const [label,data] of [['현재 매물',buy],['판매 기록',price]])target.append(e('p',data?`${label}: ${data.rows.length}건 / 검색 결과 ${data.totalReported}건 · ${data.page}페이지 · ${new Date(data.collectedAt).toLocaleString('ko-KR')}`:`${label}: 아직 수집하지 않았습니다.`));
+    if(buy?.comparisonMerged)target.append(e('p',`일반 검색 + 제작용 검색 합계 ${buy.rows.length}건 · 제작용 검색에서 확인된 매물 ${buy.craftCount}건 (중복은 한 건으로 표시). 추가 제작비를 반영한 비교는 위의 03 종합 비교에서 확인하세요.`));
+    const result=MapleCompare.compare(buy,price);
+    for(const warning of result.warnings){const p=e('p',warning);p.className='detail-warning';target.append(p);}
+    if(!result.rows.length)return;
+    target.append(Price.footnote());
+    target.append(e('p',`현재 저장된 페이지끼리 비교합니다. 날짜/가격 제외 ${result.excluded}건 · 중복 가능 기록 제외 ${result.duplicates}건. 동일 날짜·가격·옵션은 보수적으로 한 건으로 계산합니다.`));
+    if(result.lowOutliers?.length)target.append(e('p',`저가 이상치 ${result.lowOutliers.length}건을 비교 계산에서 제외했습니다. 같은 옵션·가위 횟수의 충분한 표본으로 판단하며, 수집 원본은 유지합니다.`));
+    for(const item of result.rows){
+      const box=e('article');box.className='item-details';
+      box.append(e('h3',`${item.row.name} · ${item.row.details?.starforce??'?'}성`),Price.render(item.row,'buy'),e('strong',item.verdict));
+      if(item.row.comparisonSources?.some(s=>s.role==='craft'))box.append(e('p','제작용 검색에서 확인된 매물'));
+      box.append(e('p',`비교 가능한 거래 ${item.count}건 · 구매자 총부담 환산 중앙값 ${money(item.median)}`));
+      if(item.discount!==null)box.append(e('p',`총부담 거래 범위 ${money(item.min)} ~ ${money(item.max)} · 현재 총부담은 중앙값보다 ${Math.abs(item.discount).toFixed(1)}% ${item.discount>=0?'낮음':'높음'}`));
+      const details=e('details');details.append(e('summary','비교 근거와 옵션 차이'));
+      for(const row of item.comparables){const ref=e('div');ref.className='purchase-price-reference';ref.append(e('p',`${row.date} · 비교 기준 충족`),Price.render(row,'price',{compact:true}),MapleDetailsUI.render(row));details.append(ref);}
+      for(const reference of item.otherReferences){const ref=e('div');ref.className='purchase-price-reference';ref.append(e('p',`${reference.row.date} · 계산에서 제외: ${reference.differences.join(', ')}`),Price.render(reference.row,'price',{compact:true}),MapleDetailsUI.render(reference.row));details.append(ref);}
+      if(!item.comparables.length&&!item.otherReferences.length)details.append(e('p','같은 이름의 최근 90일 판매 기록이 없습니다.'));
+      box.append(details);target.append(box);
+    }
+  }
+  root.MapleCompareUI={render};
+})(globalThis);
+</script>
+<script>(function(root){
+  const Price=root.MaplePurchasePriceUI;
+  const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
+  function render(target,data,options={}){
+    target.replaceChildren();if(!data.rows.length){target.append(el('p','조건에 맞는 결과가 없습니다.','empty'));return;}
+    const main=options.main||data.armorTarget?.main||root.MapleAccessories?.infer(data.requestedFilters||{})||undefined;
+    let page=0,selected=0;const size=12;
+    const shell=el('div',null,'auction-browser'),left=el('div',null,'auction-list-area'),list=el('div',null,'auction-list'),nav=el('div',null,'auction-pagination'),detail=el('div',null,'auction-detail');
+    detail.setAttribute('aria-label','선택한 매물 상세');left.append(list,nav);shell.append(left,detail);target.append(shell);
+    function select(index){const scroll=list.scrollTop;selected=index;draw();list.scrollTop=scroll;list.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});}
+    function draw(){
+      list.replaceChildren();nav.replaceChildren();detail.replaceChildren();
+      const start=page*size;
+      data.rows.slice(start,start+size).forEach((row,i)=>{
+        const index=start+i,d=row.details,button=el('button',null,'auction-card');button.type='button';button.setAttribute('aria-pressed',String(selected===index));
+        if(options.cardHeading)button.append(options.cardHeading(row));
+        const top=el('div',null,'card-top');top.append(el('strong',row.name),el('span',d?.starforce==null?'★ 미확인':`★ ${d.starforce}`,'card-stars'));button.append(top);
+        const badges=el('div',null,'card-badges');for(const [prefix,p]of [['잠재',d?.potential],['에디',d?.additionalPotential]]){const badge=el('span',`${prefix} ${p?.grade||'미확인'}`);badge.dataset.grade=p?.grade||'';badges.append(badge);}button.append(badges);
+        const lines=d?.potential?.lines?.map(x=>x.text).join(' · ');button.append(el('span',lines||'상세 옵션을 선택해 확인하세요.','card-options'));
+        if(root.MapleScroll)button.append(el('span',MapleScroll.analyze(row,{main}).label,'card-options'));
+        button.append(Price.render(row,data.mode,{compact:true}),el('span',data.mode==='price'?`판매일 ${row.date||'미확인'}`:`남은 시간 ${row.remainingTime||'미확인'}`,'card-time'));
+        const summary=options.cardSummary?.(row);
+        if(summary)button.append(el('span',summary,'card-options'));
+        button.addEventListener('click',()=>select(index));list.append(button);
+      });
+      const prev=el('button','← 이전'),next=el('button','다음 →');prev.type=next.type='button';prev.disabled=page===0;next.disabled=(page+1)*size>=data.rows.length;
+      prev.onclick=()=>{page--;selected=page*size;draw();};next.onclick=()=>{page++;selected=page*size;draw();};
+      nav.append(prev,el('span',`${page+1} / ${Math.ceil(data.rows.length/size)} · 총 ${data.rows.length}건`),next);
+      const row=data.rows[selected],price=Price.render(row,data.mode,{footnote:true});price.classList.add('selected-price');if(options.beforePrice)detail.append(options.beforePrice(row));
+      detail.append(price,MapleDetailsUI.tooltip(row,main));
+      if(options.renderDetail)detail.append(options.renderDetail(row));
+    }draw();
+  }
+  root.MapleResultsUI={render};
+})(globalThis);
+</script>
+<script>(function(root){
+ 'use strict';
+ async function pack(pool){
+  const json=JSON.stringify(pool);if(new TextEncoder().encode(json).length<2000000)return pool;
+  const stream=new Blob([json]).stream().pipeThrough(new CompressionStream('gzip'));
+  const bytes=new Uint8Array(await new Response(stream).arrayBuffer());let binary='';for(let i=0;i<bytes.length;i+=32768)binary+=String.fromCharCode(...bytes.subarray(i,i+32768));
+  return {codec:'gzip-base64',version:1,data:btoa(binary)};
+ }
+ async function unpack(value){
+  if(Array.isArray(value))return value;if(!value)return null;
+  if(value.codec!=='gzip-base64'||value.version!==1)throw Error('저장된 수집 결과 형식을 확인하지 못했습니다.');
+  const bytes=Uint8Array.from(atob(value.data),c=>c.charCodeAt(0));
+  const json=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();const pool=JSON.parse(json);
+  if(!Array.isArray(pool))throw Error('저장된 수집 결과가 올바르지 않습니다.');return pool;
+ }
+ root.MapleResultStorage={pack,unpack};if(typeof module!=='undefined')module.exports=root.MapleResultStorage;
+})(globalThis);
+</script>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const money=n=>n.toLocaleString('ko-KR')+' 메소';
+function calculate(){
+  const raw=$('price').value.trim(), n=Number(raw.replaceAll(',',''));
+  const fee=$('world').checked?Math.ceil(n/10):0;
+  const ok=/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw)&&n>0&&Number.isSafeInteger(n+fee);
+  $('total').textContent=ok?money(n+fee):'등록가 확인';
+  $('fee').textContent=ok?'관세 환산액 '+money(fee):'양의 정수를 입력하세요.';
+}
+$('price').oninput=$('world').onchange=calculate;
+$('price').onfocus=()=>{$('price').value=$('price').value.replaceAll(',','');calculate()};
+$('price').onblur=()=>{if(/^\d+$/.test($('price').value)&&Number.isSafeInteger(+$('price').value))$('price').value=(+$('price').value).toLocaleString('ko-KR')};
+calculate();
+
+const labels={buy:'현재 매물',price:'판매 기록',compare:'시세 비교'};
+let pages=[],mode='buy',example=false,selected={};
+const initial=$('notice').textContent;
+function note(text,error=false){$('notice').textContent=text;$('notice').classList.toggle('error',error)}
+function blank(title,body){
+  const div=document.createElement('div'),head=document.createElement('strong');
+  head.textContent=title;div.className='blank';div.append(head,body);$('view').replaceChildren(div);
+}
+function describe(b){
+  return [b.collectionRole==='craft'?'제작용 '+(b.craftRoute||''):'',b.requestedFilters?.keyword||b.rows[0]?.name||'검색 결과',b.page+'페이지',new Date(b.collectedAt).toLocaleString('ko-KR'),b.rows.length+'건'].filter(Boolean).join(' · ');
+}
+function picker(key,list,element){
+  element.replaceChildren();element.setAttribute('aria-label',labels[key]+' 선택');
+  list.forEach((b,i)=>element.add(new Option((i+1)+'. '+describe(b),i)));
+  if(!list.includes(selected[key]))selected[key]=list[0];
+  element.selectedIndex=list.indexOf(selected[key]);
+  element.onchange=()=>{selected[key]=list[element.selectedIndex];paint()};
+  return selected[key];
+}
+function paint(){
+  try{draw()}catch(e){blank('표시할 수 없는 자료입니다.','다른 페이지를 선택하거나 원본 JSON을 다시 확인하세요.');note(e.message,true)}
+}
+function draw(){
+  const view=$('view'),meta=$('meta');
+  $('clear').hidden=!pages.length;$('modes').replaceChildren();view.replaceChildren();meta.replaceChildren();
+  for(const [key,label] of Object.entries(labels)){
+    const btn=document.createElement('button');
+    btn.textContent=label+(key==='compare'?'':'  '+pages.filter(b=>b.mode===key).reduce((n,b)=>n+b.rows.length,0));
+    btn.setAttribute('aria-pressed',String(mode===key));
+    btn.onclick=()=>{mode=key;$('query').value='';paint()};$('modes').append(btn);
+  }
+  const list=pages.filter(b=>b.mode===mode);
+  $('controls').hidden=!list.length;
+  if(mode==='compare'){
+    const buy=pages.filter(b=>b.mode==='buy'&&b.collectionRole!=='craft'),sales=pages.filter(b=>b.mode==='price');
+    if(!buy.length||!sales.length)return blank('비교할 두 자료가 필요해요.','현재 매물과 과거 판매 기록 JSON을 함께 불러오세요.');
+    const inputs=[buy,sales].map((arr,i)=>{
+      const select=document.createElement('select'),label=document.createElement('label');
+      label.append(i?'판매 기록':'현재 매물',select);meta.append(label);
+      return picker(i?'sales':'current',arr,select);
+    });
+    MapleCompareUI.render(view,...inputs);return;
+  }
+  if(!list.length)return blank(labels[mode]+' 불러오기','JSON 파일을 불러오거나 위의 예시로 시작하세요.');
+  const b=picker(mode,list,$('batch')),q=$('query').value.trim().toLowerCase(),sort=+$('order').value;
+  const rows=b.rows.filter(r=>r.name.toLowerCase().includes(q));
+  if(sort)rows.sort((a,b)=>Number.isSafeInteger(a.priceMesos)&&Number.isSafeInteger(b.priceMesos)?sort*(a.priceMesos-b.priceMesos):Number.isSafeInteger(b.priceMesos)-Number.isSafeInteger(a.priceMesos));
+  meta.textContent='표시 '+rows.length+' / '+b.rows.length+'건　·　페이지 상세 완료 '+b.rows.filter(r=>r.detailStatus==='complete'&&r.details).length+'건　·　'+(b.marketContext?.world||'월드 미확인');
+  MapleResultsUI.render(view,{...b,rows});
+}
+function reset(data=[],demo=false){
+  pages=data;example=demo;selected={};mode=data[0]?.mode||'buy';$('query').value='';$('order').value='0';note(initial);paint();
+}
+async function unpack(data){
+  const batches=data.pool?await MapleResultStorage.unpack(data.pool):data.batches||data.collection||(data.datasets?Object.values(data.datasets).filter(Boolean):[data]);
+  if(!Array.isArray(batches)||!batches.length)throw Error('빈 자료입니다.');
+  for(const b of batches){
+    if(!['buy','price'].includes(b?.mode)||!Array.isArray(b.rows)||!Number.isFinite(Date.parse(b.collectedAt))||
+      b.rows.some(r=>typeof r?.name!=='string'||(r.details&&!Array.isArray(r.details.stats))))throw Error('수집기 JSON 형식을 확인하세요.');
+  }
+  return batches;
+}
+async function readFiles(files){
+  if(!files.length)return;
+  const items=[];let filename;
+  try{
+    for(const file of files){
+      filename=file.name;
+      const data=JSON.parse((await file.text()).replace(/^\uFEFF/,''));
+      items.push(...await unpack(data));
+    }
+    const unique=new Map();
+    for(const b of [...(example?[]:pages),...items])unique.set(JSON.stringify(b),b);
+    reset([...unique.values()]);mode=items[0].mode;selected[mode]=items[0];paint();
+    note('총 '+pages.length+'개 페이지를 열었습니다. 동일한 자료는 한 번만 표시합니다.');
+  }catch(e){note(filename+' 파일을 열 수 없습니다. 수집기에서 내보낸 JSON을 확인하세요. 기존 자료는 유지됩니다.',true)}
+}
+$('load').onclick=()=>$('files').click();
+$('files').onchange=e=>{readFiles([...e.target.files]);e.target.value=''};
+document.ondragover=e=>e.preventDefault();
+document.ondrop=e=>{e.preventDefault();readFiles([...e.dataTransfer.files])};
+$('clear').onclick=()=>reset();
+$('query').oninput=$('order').onchange=paint;
+$('demo').onclick=()=>{
+  if(pages.length&&!example&&!confirm('현재 목록을 비우고 예시로 바꿀까요?'))return;
+  const rows=['에테르넬 메이지햇','에테르넬 나이트팬츠','에테르넬 아처후드'].map((name,i)=>({
+    name,priceMesos:[185,230,162][i]*100000000,detailStatus:'partial',
+    details:{displayName:name,starforce:[18,22,17][i],maxStarforce:30,stats:[],potential:{grade:'레전드리',lines:[{text:['INT','STR','DEX'][i]+' +12%'}]},rawText:'화면 확인용 가상 예시'}
+  }));
+  reset([{mode:'buy',page:1,collectedAt:new Date().toISOString(),rows,totalReported:3}],true);
+  note('가상 예시 3건 · 실제 시세가 아닙니다. W 표시와 세부 옵션 일부는 미확인 상태입니다.');
+};
+reset();
+
+</script></body></html>
